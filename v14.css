@@ -1,0 +1,30 @@
+/* Crimson Dimensions: sculptural glass/motion layers, never on top of reading. */
+.v14-decorated{position:relative;isolation:isolate}
+.v14-layer-root{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;isolation:isolate}
+.v14-object{position:absolute;left:var(--ox);top:var(--oy);width:var(--ow);opacity:var(--oa);transform:translate3d(calc(-50% + var(--dx,0px)),var(--dy,0px),0) rotate(var(--dr,0deg));will-change:transform;pointer-events:none}
+.v14-object img{width:100%;height:auto;display:block;pointer-events:none;transform-origin:center;filter:drop-shadow(0 8px 18px #5b021e50)}
+.v14-live .v14-object img{animation:v14-buoy 10s ease-in-out infinite;animation-delay:var(--phase)}
+.v14-live .v14-object.v14-ribbon img{animation:v14-ribbon-air 12s ease-in-out infinite;animation-delay:var(--phase)}
+.v14-live .v14-object.v14-fragment img{animation:v14-crystal-air 9s ease-in-out infinite;animation-delay:var(--phase)}
+@keyframes v14-buoy{0%,100%{transform:translateY(0) rotate(-6deg) scale(1)}50%{transform:translateY(-20px) rotate(8deg) scale(1.035)}}
+@keyframes v14-ribbon-air{0%,100%{transform:translate(0,0) rotate(3deg) scale(1)}50%{transform:translate(15px,-16px) rotate(-7deg) scale(1.04)}}
+@keyframes v14-crystal-air{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(17px) rotate(7deg)}}
+#cv .v6-chapter,#cv .v6-cv-grid,#cv .v6-signature-line,#intro .intro-meta,#intro .statement,#intro .intro-copy,#work>.section-title,#work .v8-workhint,#workStatus,#selected,.about-body .about-statement,.about-body #profile,.about-body #resume,#backgroundPage>.bg-hero,#backgroundPage>.bg-list,#backgroundPage>.bg-lower{position:relative;z-index:1}
+#intro .v14-object img{filter:drop-shadow(0 4px 13px #680b1b32)}
+/* A small tactile shine on important controls; does not add competing animation. */
+#v13-menu,#v13-back,.work-dock button,.v12-index-tile{transition:transform .28s cubic-bezier(.18,.95,.22,1),box-shadow .3s,border-color .3s}
+#v13-menu:hover,#v13-back:hover,.work-dock button:hover{box-shadow:0 0 17px #ff66862b}
+#v13-menu:active,#v13-back:active,.work-dock button:active{transform:scale(.96)}
+#v13-panel button{position:relative;padding-right:39px}
+.v14-nav-key{position:absolute;right:10px;top:50%;transform:translateY(-50%);font:500 10px/1 var(--font-display);color:#ffc2d1;background:#ffffff0e;border:1px solid #fff2;padding:4px 6px;border-radius:5px}
+#v14-help{width:min(470px,92vw);max-height:86svh;overflow:auto;border:1px solid #ffacc34a;border-radius:22px;padding:0;background:#180b10f5;color:#fff;box-shadow:0 30px 100px #0009;backdrop-filter:blur(20px)}
+#v14-help::backdrop{background:#0b0208a8;backdrop-filter:blur(6px)}
+.v14-help-shell{padding:26px}.v14-help-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:19px}
+.v14-help-heading span{font:700 9px/1 var(--font-display);letter-spacing:.18em;color:#ff9fb5}
+.v14-help-heading h2{font:650 clamp(23px,4vw,34px)/1 var(--font-display);letter-spacing:-.06em;margin:9px 0 0}
+#v14-help-close{width:34px;height:34px;font-size:24px;border-radius:50%;background:#ffffff13;border:1px solid #ffffff28;color:#fff}
+.v14-key-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:9px 1px;border-bottom:1px solid #fff1;font:500 13px/1.4 var(--font-display)}
+.v14-key-row kbd{min-width:31px;text-align:center;font:650 11px var(--font-display);color:#ffdce4;background:#ffffff0f;padding:5px 8px;border:1px solid #ffffff25;border-radius:6px}
+@media(max-width:700px){.v14-object{width:calc(var(--ow) * 1.15);opacity:calc(var(--oa) * .66)}#work .v14-ribbon{display:none}}
+@media(prefers-reduced-motion:reduce){.v14-object,.v14-object img{animation:none!important;will-change:auto}}
+html[data-motion="reduced"] .v14-object,html[data-motion="reduced"] .v14-object img{animation:none!important;will-change:auto}

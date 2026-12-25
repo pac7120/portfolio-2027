@@ -1,0 +1,28 @@
+/* V17 — a single transient contextual annotation, in the existing dashed-arrow language. */
+#v17-guide-toggle{display:flex;align-items:center;gap:5px;min-height:30px;padding:6px 8px;border:1px solid #fff3;border-radius:99px;background:#ffffff0e;color:inherit;white-space:nowrap}
+#v17-guide-toggle>span{font-size:13px;line-height:1}
+#v17-guide-toggle small{font:600 9px/1 var(--font-display);letter-spacing:.025em}
+#v17-guide-toggle[aria-pressed="true"]{border-color:#ffafb9a0;box-shadow:0 0 11px #ff7a9028}
+#v17-guide-toggle[aria-pressed="false"]{opacity:.63}
+#v17-guide-note{position:fixed;z-index:97;width:min(225px,calc(100vw - 28px));padding:11px 15px 13px;border:1px solid #ffb5c669;border-radius:12px;background:linear-gradient(130deg,#581124ef,#17070eea);color:#fff;box-shadow:0 8px 28px #0005,0 0 14px #ff657629;backdrop-filter:blur(14px);pointer-events:none;opacity:0;visibility:hidden;transform:translateY(5px) scale(.98);transition:opacity .68s,transform .35s cubic-bezier(.2,.8,.2,1),visibility .68s}
+#v17-guide-note.on{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+#v17-guide-note.v17-muted{opacity:.16}
+#v17-guide-num{display:block;font:650 8px/1 var(--font-display);letter-spacing:.12em;color:#ffaebe;margin:0 0 6px}
+#v17-guide-title{display:block;color:#fff;font:700 12px/1.15 var(--font-display);letter-spacing:.025em;padding-right:12px}
+#v17-guide-text{margin:6px 0 0;color:#ffdce3;font:500 11px/1.4 var(--font-body);letter-spacing:0}
+#v17-note-close{position:absolute;top:6px;right:6px;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;color:#ffbbc9;background:#ffffff0d;font-size:16px;line-height:1;pointer-events:auto}
+#v17-guide-arrow{position:fixed;inset:0;width:100vw;height:100vh;z-index:96;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .65s,visibility .65s;overflow:visible}
+#v17-guide-arrow.on{opacity:1;visibility:visible}
+#v17-guide-arrow.v17-muted{opacity:.12}
+#v17-guide-line{fill:none;stroke:#ffd1db;stroke-width:1.6;stroke-dasharray:5 5;stroke-linecap:round;filter:drop-shadow(0 0 4px #fd5b8090);animation:v17-arrow-flow 1.7s linear infinite}
+@keyframes v17-arrow-flow{to{stroke-dashoffset:-20}}
+body.v17-guide-show #v16-sound-guide{opacity:0;visibility:hidden}
+body.viewing #v17-guide-note,body.viewing #v17-guide-arrow{opacity:0;visibility:hidden}
+.v15-prop .v15-canvas{filter:drop-shadow(0 8px 14px #59102957) saturate(1.12)}
+/* Richer glass edge lighting, without tinting or resampling the actual artwork. */
+.editorial-card,.v9-contact-card,.v6-roles span{border-color:#ffd2e02e}
+.editorial-card:hover{border-color:#ffa2beaa;box-shadow:0 19px 45px #0008,0 0 24px #ff5d8b39,inset 0 1px 1px #fff6}
+.v9-contact-card:hover{border-color:#ffe2e7a0;background:linear-gradient(140deg,#ffadc239,#65102921)}
+#backgroundPage .bg-row{box-shadow:0 8px 26px #0003,inset 0 1px 1px #ffbdcf19}
+@media(max-width:700px){#v17-guide-toggle{padding:6px;min-height:28px}#v17-guide-toggle small{display:none}#v17-guide-note{width:min(195px,calc(100vw - 24px));padding:9px 12px 10px}#v17-guide-title{font-size:10px}#v17-guide-text{font-size:10px}}
+html[data-motion="reduced"] #v17-guide-note,html[data-motion="reduced"] #v17-guide-arrow{transition:none;transform:none}html[data-motion="reduced"] #v17-guide-line{animation:none}

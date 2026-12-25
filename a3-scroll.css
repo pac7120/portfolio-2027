@@ -1,0 +1,16 @@
+
+/* A3 scroll lens — artwork remains accurate at reading position; scroll bends into perspective. */
+#projectPage .ed-gallery .ed-figure.reveal .ed-art,#projectPage .ed-cover.reveal .ed-art{animation:none}
+#projectPage .ed-art,#projectPage .ed-next-image{background:transparent;position:relative;overflow:visible}
+#projectPage .ed-art img,#projectPage .ed-next-image img{transition:transform .8s var(--ease),opacity .12s linear}
+#projectPage .warp-live img{opacity:0;transform:none!important}
+#projectPage .scroll-lens{position:absolute;pointer-events:none;display:block;z-index:1;max-width:none;transform-origin:50% 50%;will-change:contents}
+#projectPage .ed-art .ed-full,#projectPage .ed-art .ed-play{z-index:3}
+#projectPage .ed-cover .ed-art{background:transparent}
+#projectPage .ed-project-left .ed-code,#projectPage .ed-project-left .ed-denom{transform:translateY(calc(var(--case-scroll-speed,0) * -8px));transition:transform .12s linear}
+#projectPage .ed-figure figcaption{transition:opacity .25s}
+#projectPage .ed-next-image{isolation:isolate}
+#projectPage .ed-gallery{row-gap:clamp(45px,7.2vw,120px)}
+html[data-motion=reduced] #projectPage .ed-art img{opacity:1!important;transform:none!important}
+html[data-motion=reduced] #projectPage .scroll-lens{display:none!important}
+@media(prefers-reduced-motion:reduce){#projectPage .scroll-lens{display:none!important}#projectPage .warp-live img{opacity:1!important}}

@@ -1,0 +1,25 @@
+/* V12 — refined case presentation, native scrolling, responsive artwork index. */
+#projectPage .ed-art img,#projectPage .ed-next-image img{translate:0 var(--v12-gallery-y,0px);rotate:x var(--v12-gallery-tilt,0deg);transform-origin:center;will-change:auto}
+#projectPage .ed-art:hover img{scale:1.015}
+#projectPage .ed-project-metadata{gap:11px}
+#projectPage .ed-project-metadata>div{padding:14px;border:1px solid #ffffff1d;background:linear-gradient(145deg,#ffffff09,#ffffff03);border-radius:12px;overflow-wrap:anywhere}
+#projectPage .ed-project-metadata small{letter-spacing:.13em;color:var(--case-fg,#fff);opacity:.72}
+#projectPage .ed-project-metadata p{line-height:1.55}
+.v12-visual-index{padding:18px var(--rim) 30px;border-bottom:1px solid #ffffff18;max-width:1650px;margin:auto}
+.v12-index-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--case-fg);font:600 10px var(--font-display);letter-spacing:.13em;margin-bottom:14px}
+.v12-index-heading strong{font-size:13px;letter-spacing:.09em}
+.v12-index-rail{display:flex;gap:10px;overflow:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;padding:0 0 10px}
+.v12-index-tile{flex:0 0 clamp(100px,12vw,178px);aspect-ratio:1.48;position:relative;display:block;border-radius:11px;overflow:hidden;border:1px solid #ffffff30;background:#ffffff06;scroll-snap-align:start;transition:box-shadow .3s,border-color .3s}
+.v12-index-tile img{display:block;width:100%;height:100%;object-fit:cover}
+.v12-index-tile>span{position:absolute;left:6px;bottom:6px;border-radius:6px;background:#10080bc9;color:white;padding:5px 6px;font:600 9px var(--font-display)}
+.v12-index-tile:hover,.v12-index-tile:focus-visible{border-color:#ff8496;box-shadow:0 0 15px #fa364733}
+.v12-prev-project{color:inherit;max-width:50%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#selected .ed-grid{grid-auto-rows:auto}
+#selected .editorial-card{min-width:0}
+#selected .editorial-card .ec-image img{object-fit:cover}
+:focus-visible{outline:2px solid #ffadb7;outline-offset:4px}
+@media(pointer:coarse){#v9-project-tip,#v9-pointer-link{display:none!important}.editorial-card{touch-action:pan-y}}
+@media(max-width:700px){.v12-visual-index{padding:16px 17px 20px}.v12-index-tile{flex-basis:105px}.v12-index-heading{font-size:8px}.v12-index-heading strong{font-size:11px}.ed-project-metadata>div{padding:12px}.v12-prev-project{font-size:9px}}
+html[data-motion="reduced"] #projectPage .ed-art img,html[data-motion="reduced"] #projectPage .ed-next-image img{translate:none!important;rotate:none!important;scale:none!important}
+.v12-guide-link{font-size:10px;color:#ffe7ea;text-decoration:underline;text-underline-offset:4px}
+.footer-bottom{flex-wrap:wrap}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" fill="none">
+<defs><radialGradient id="lens" cx=".35" cy=".25" r=".78"><stop stop-color="#ffb6c3" stop-opacity=".72"/><stop offset=".20" stop-color="#e54968" stop-opacity=".32"/><stop offset=".62" stop-color="#650d2a" stop-opacity=".15"/><stop offset=".91" stop-color="#14020c" stop-opacity=".76"/><stop offset="1" stop-color="#ff9aba" stop-opacity=".74"/></radialGradient><linearGradient id="ring" x1="76" y1="42" x2="433" y2="468" gradientUnits="userSpaceOnUse"><stop stop-color="#fff5f7"/><stop offset=".15" stop-color="#fb395e"/><stop offset=".48" stop-color="#3c081b"/><stop offset=".72" stop-color="#ff7f9d"/><stop offset="1" stop-color="#ffeef2"/></linearGradient><radialGradient id="light"><stop stop-color="#ffe4e8" stop-opacity=".6"/><stop offset="1" stop-color="#ff8097" stop-opacity="0"/></radialGradient></defs>
+<circle cx="260" cy="260" r="155" fill="url(#lens)" stroke="#ffbfd1" stroke-opacity=".65" stroke-width="1.6"/>
+<circle cx="260" cy="260" r="140" stroke="#ffd2dc" stroke-opacity=".15"/>
+<ellipse cx="260" cy="260" rx="226" ry="81" transform="rotate(-31 260 260)" stroke="url(#ring)" stroke-width="7"/>
+<ellipse cx="260" cy="260" rx="218" ry="78" transform="rotate(-31 260 260)" stroke="#ffe8ee" stroke-opacity=".62" stroke-width="1"/>
+<ellipse cx="260" cy="260" rx="217" ry="82" transform="rotate(39 260 260)" stroke="#ff819f" stroke-opacity=".45" stroke-dasharray="5 11"/>
+<path d="M90 197C164 125 304 108 364 174" stroke="#fff3f5" stroke-width="3" stroke-opacity=".57" stroke-linecap="round"/>
+<circle cx="183" cy="147" r="26" fill="url(#light)"/><circle cx="183" cy="147" r="2.5" fill="#fff"/><circle cx="427" cy="166" r="4" fill="#ffb0c0"/><circle cx="92" cy="354" r="3" fill="#ffe4ed"/>
+<g stroke="#ffbbd0" stroke-opacity=".44"><path d="M260 21v52M260 447v52M20 260h50M450 260h50"/><circle cx="260" cy="260" r="239" stroke-dasharray="2 13"/></g>
+</svg>

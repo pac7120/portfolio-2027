@@ -1,0 +1,2 @@
+Font mặc định: Be Vietnam Pro, có hỗ trợ tiếng Việt. Giấy phép OFL nằm ở OFL.txt.
+Muốn thay font: chép font TTF/WOFF2 hợp pháp vào thư mục này, sửa fonts.css (url, font-family và font-weight). Có thể chọn riêng font chữ nội dung và tiêu đề qua --font-body / --font-display.

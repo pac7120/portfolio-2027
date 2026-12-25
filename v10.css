@@ -1,0 +1,35 @@
+/* Crimson Waters — compact CV and autonomous koi motifs */
+#cv.v6-cv{min-height:100svh;padding:clamp(76px,10.8svh,112px) clamp(20px,6vw,100px) clamp(25px,4svh,54px);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;overflow:hidden}
+#cv .v6-chapter{margin-bottom:clamp(12px,2.3svh,28px)}
+#cv .v6-cv-grid{width:100%;gap:clamp(22px,4vw,70px);grid-template-columns:minmax(0,.78fr) minmax(0,1.45fr);align-items:center}
+#cv .v6-cv-photo img{max-height:min(50svh,430px);width:100%;object-fit:contain}
+#cv .v6-cv-photo figcaption{font-size:9px;margin-top:8px}
+#cv .v6-myname{width:clamp(125px,min(24vw,24svh),275px);max-height:10svh}
+#cv .v6-cv-copy h2{font-size:clamp(31px,min(5.5vw,7svh),76px);line-height:1.02;margin:1px 0 10px}
+#cv .v6-roles{gap:8px;margin:8px 0 12px}
+#cv .v6-roles span{padding:8px 12px;font-size:clamp(14px,min(2vw,2.9svh),23px)}
+#cv .v6-cv-copy>p{font-size:clamp(12px,min(1.22vw,1.9svh),16px);line-height:1.51;margin:0}
+#cv .v6-contact-label{margin:14px 0 7px;font-size:10px}
+#cv .v6-cv-contacts{gap:7px 15px;font-size:clamp(10px,min(1.02vw,1.7svh),13px)}
+#cv .v6-cv-contacts b{width:22px;height:22px;font-size:10px}
+#cv .v6-cv-more{margin-top:13px;padding:9px 13px;font-size:10px}
+#cv .v6-signature-line{height:28px;margin:clamp(9px,2svh,20px) auto 0;width:100%}
+#cvTransition{height:95svh;min-height:300px;pointer-events:none;background:transparent}
+.v5-title{pointer-events:auto!important}.v5-hero-stage.v10-title-hidden .v5-title{pointer-events:none!important}
+#v9-project-tip.v10-quote strong{text-transform:none;font-size:14px;letter-spacing:0}
+#sound{min-width:65px;display:flex!important;gap:6px;align-items:center;white-space:nowrap;font-size:15px;padding:7px 9px;border:1px solid #fff5;border-radius:99px;background:#ffffff13;backdrop-filter:blur(10px)}
+#sound small{font:600 10px/1 var(--font-display)}
+#sound[aria-pressed="true"]{border-color:#ffe0e5;box-shadow:0 0 18px #ff74844d}
+#v10-fishes,#v10-feed{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:53;opacity:0;transition:opacity .5s;overflow:hidden}
+#v10-feed{z-index:54}#v10-fishes.on,#v10-feed.on{opacity:1}
+@media(max-height:650px) and (min-width:701px){#cv.v6-cv{padding-top:70px;padding-bottom:18px}#cv .v6-cv-photo img{max-height:47svh}#cv .v6-signature-line{height:15px;margin-top:8px}}
+@media(max-width:700px){#cv.v6-cv{padding:78px 17px 40px;min-height:100svh}#cv .v6-cv-grid{grid-template-columns:1fr;gap:13px}#cv .v6-cv-photo{max-width:200px;padding-bottom:5px}#cv .v6-cv-photo img{max-height:27svh}#cv .v6-cv-photo figcaption{font-size:7px}#cv .v6-myname{width:145px}#cv .v6-cv-copy h2{font-size:clamp(31px,8.4vw,46px)}#cv .v6-cv-copy>p{font-size:12px}#cv .v6-cv-contacts{grid-template-columns:1fr 1fr;gap:8px;font-size:10px}#cv .v6-roles span{font-size:13px}#cv .v6-signature-line{height:20px}#cvTransition{height:85svh}#sound{min-width:32px;padding:7px}#sound small{display:none}}
+@media(prefers-reduced-motion:reduce){#v10-fishes,#v10-feed{display:none!important}}
+html[data-motion="reduced"] #v10-fishes,html[data-motion="reduced"] #v10-feed{display:none!important}
+.v10-sound-control{position:relative;display:flex;align-items:center;gap:6px}
+.v10-volume{position:absolute;top:calc(100% + 9px);right:0;display:flex;align-items:center;gap:6px;width:205px;padding:8px 10px;border-radius:14px;background:#15070be8;border:1px solid #fff4;box-shadow:0 6px 24px #0005;backdrop-filter:blur(12px);color:white;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .25s,transform .25s,visibility .25s;}
+.v10-sound-control:hover .v10-volume,.v10-sound-control:focus-within .v10-volume,.v10-sound-control.v10-sound-on .v10-volume{opacity:1;visibility:visible;transform:translateY(0)}
+.v10-volume::before{content:"";position:absolute;top:-10px;left:0;right:0;height:12px;background:transparent}
+.v10-volume button{width:23px;min-height:26px;font-size:17px;line-height:1;color:#fff;border:1px solid #fff3;background:#ffffff19;border-radius:7px}
+.v10-volume input{width:83px;min-width:0;accent-color:#ff455b}.v10-volume output{font:600 10px var(--font-display);min-width:27px;text-align:right}
+@media(max-width:700px){.v10-volume{right:-70px;width:190px}.v10-volume input{width:70px}}
