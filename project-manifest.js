@@ -1,59 +1,133 @@
 window.PROJECT_MANIFEST = {
   "projects": [
     {
-      "id": "branding",
+      "id": "other",
       "meta": {
-        "id": "branding",
-        "chapter": "branding",
-        "title": "HACTECH",
-        "tag": "VISUAL IDENTITY",
-        "desc": "Bộ nhận diện dùng biểu trưng chữ cách điệu, xanh dương mạnh kết hợp nền trắng. Các mockup thể hiện sự đồng bộ trên áo, túi, cốc, mũ và ấn phẩm.",
-        "deliverables": "Logo ứng dụng · Mockup · Bộ nhận diện",
-        "color": "#2118d6",
-        "ink": "#ffffff"
+        "id": "other",
+        "chapter": "other",
+        "title": "Khu Phố Văn Hóa",
+        "tag": "GAME ART / GRADUATION PROJECT",
+        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
+        "deliverables": "Game art · Environment · Character design · UI",
+        "color": "#edd8a3",
+        "ink": "#2d3323"
       },
       "items": [
         {
-          "title": "HACTECH 1",
-          "image": "projects/02-branding/01-hactech/1798302022666-a1f80d.png",
-          "width": 4689,
-          "height": 3126
+          "title": "game",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446521587-efc06f.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "HACTECH 1",
-          "image": "projects/02-branding/01-hactech/1798302919636-d79890.png",
-          "width": 4689,
-          "height": 3126
+          "title": "game (2)",
+          "video": "projects/07-other/01-khu-pho-van-hoa/1798447204513-cd8f56.mp4"
         },
         {
-          "title": "HACTECH 2",
-          "image": "projects/02-branding/01-hactech/1798302875815-e1503b.png",
-          "width": 6250,
-          "height": 2473
+          "title": "game (1)",
+          "video": "projects/07-other/01-khu-pho-van-hoa/1798446934228-d3004a.mp4"
         },
         {
-          "title": "HACTECH 3",
-          "image": "projects/02-branding/01-hactech/1798302875889-3a40c5.png",
-          "width": 6251,
-          "height": 3808
+          "title": "game (1)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606336-de7af9.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "HACTECH 4",
-          "image": "projects/02-branding/01-hactech/1798302875997-427cd5.png",
-          "width": 6251,
-          "height": 4168
+          "title": "game (3)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607094-ed3408.png",
+          "width": 2333,
+          "height": 4320
         },
         {
-          "title": "HACTECH 5",
-          "image": "projects/02-branding/01-hactech/1798302876116-dc7bdf.png",
-          "width": 1024,
+          "title": "game (8)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606457-3c4dcb.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "game (7)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606601-e71146.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "game (6)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606706-38e9c9.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "game (5)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606852-338634.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "game (2)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607200-d9e9a7.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "rr ps5",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765692-7a13b2.png",
+          "width": 3282,
+          "height": 1925
+        },
+        {
+          "title": "rr ps6",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765765-c74b7f.png",
+          "width": 3282,
+          "height": 1925
+        },
+        {
+          "title": "demo 4",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446808118-e83ded.png",
+          "width": 2754,
           "height": 1536
         },
         {
-          "title": "HACTECH 6",
-          "image": "projects/02-branding/01-hactech/1798302876141-2b82f9.png",
-          "width": 1254,
-          "height": 1254
+          "title": "stande_in chiều rộng 16, chiều dài scale",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765592-2a1e6b.png",
+          "width": 1701,
+          "height": 4535
+        },
+        {
+          "title": "demo1",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446816931-9e6562.png",
+          "width": 2608,
+          "height": 1600
+        },
+        {
+          "title": "demo2",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446830587-08b262.png",
+          "width": 2752,
+          "height": 1536
+        },
+        {
+          "title": "HOME_1",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446838005-746b22.png",
+          "width": 7680,
+          "height": 4320
+        },
+        {
+          "title": "Khu tập thể",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446842708-460526.png",
+          "width": 15000,
+          "height": 8437
+        },
+        {
+          "title": "trang chủ",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446855669-962be4.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "Artboard 1 copy",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446894536-be266d.png",
+          "width": 3840,
+          "height": 2160
         }
       ]
     },
@@ -121,6 +195,434 @@ window.PROJECT_MANIFEST = {
           "image": "projects/07-other/02-dark-hours-ta-muc/1798304263431-d1cb8e.png",
           "width": 568,
           "height": 851
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "meta": {
+        "id": "motion",
+        "chapter": "motion",
+        "title": "Tò Te Tí",
+        "tag": "MOTION GRAPHICS",
+        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
+        "deliverables": "Motion graphics · Visual development · Video preview",
+        "color": "#211a4a",
+        "ink": "#f0eeff"
+      },
+      "items": [
+        {
+          "title": "tò te tí",
+          "video": "projects/06-motion/01-to-te-ti/1798443441956-6f901b.mp4"
+        },
+        {
+          "title": "cover",
+          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
+          "width": 1800,
+          "height": 1668,
+          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
+        }
+      ]
+    },
+    {
+      "id": "media-2",
+      "meta": {
+        "id": "media-2",
+        "chapter": "social",
+        "title": "TOSHIKO",
+        "tag": " SOCIAL",
+        "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
+        "deliverables": "Banner · Poster social ",
+        "color": "#1714c2",
+        "ink": "#fff4e8"
+      },
+      "items": [
+        {
+          "title": "TOSIKO (1)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (4)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (5)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (6)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (7)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (8)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (9)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (2)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (3)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
+          "width": 600,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "du-an-moi-my713mz1",
+      "meta": {
+        "id": "du-an-moi-my713mz1",
+        "chapter": "social",
+        "title": "Banner thẩm mỹ",
+        "tag": "banner",
+        "desc": "",
+        "deliverables": "banner",
+        "color": "#8c1625",
+        "ink": "#ffffff"
+      },
+      "items": [
+        {
+          "title": "tm (1)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563108-58da89.jpg",
+          "width": 810,
+          "height": 544
+        },
+        {
+          "title": "tm (20)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563080-40d189.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (1)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563132-2907a6.png",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "title": "tm (2)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563148-bb9ef1.jpg",
+          "width": 1226,
+          "height": 468
+        },
+        {
+          "title": "tm (2)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563178-3bb5d5.png",
+          "width": 3333,
+          "height": 3333
+        },
+        {
+          "title": "tm (3)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563292-d0b81f.jpg",
+          "width": 465,
+          "height": 465
+        },
+        {
+          "title": "tm (3)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563310-069ed4.png",
+          "width": 1350,
+          "height": 1080
+        },
+        {
+          "title": "tm (4)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563334-9d0785.jpg",
+          "width": 463,
+          "height": 463
+        },
+        {
+          "title": "tm (4)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563349-1893aa.png",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "title": "tm (5)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563371-c19f33.jpg",
+          "width": 1224,
+          "height": 466
+        },
+        {
+          "title": "tm (5)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563400-e9e065.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (6)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563420-ef9ffb.png",
+          "width": 1350,
+          "height": 1080
+        },
+        {
+          "title": "tm (7)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563444-291a8f.png",
+          "width": 747,
+          "height": 748
+        },
+        {
+          "title": "tm (8)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563457-39baeb.png",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "title": "tm (9)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563508-7cb350.png",
+          "width": 598,
+          "height": 900
+        },
+        {
+          "title": "tm (10)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563518-8cc476.png",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "title": "tm (11)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563532-b04b47.png",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "title": "tm (12)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563550-14296e.png",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "title": "tm (13)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563563-59cd83.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (14)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563585-e228ac.png",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "title": "tm (15)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563599-7b832e.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (16)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563619-af0b90.png",
+          "width": 3320,
+          "height": 1263
+        },
+        {
+          "title": "tm (17)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563672-6a8797.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (18)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563692-ca6071.png",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "tm (19)",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563715-faf93f.png",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "id": "branding",
+      "meta": {
+        "id": "branding",
+        "chapter": "branding",
+        "title": "HACTECH",
+        "tag": "VISUAL IDENTITY",
+        "desc": "Bộ nhận diện dùng biểu trưng chữ cách điệu, xanh dương mạnh kết hợp nền trắng. Các mockup thể hiện sự đồng bộ trên áo, túi, cốc, mũ và ấn phẩm.",
+        "deliverables": "Logo ứng dụng · Mockup · Bộ nhận diện",
+        "color": "#2118d6",
+        "ink": "#ffffff"
+      },
+      "items": [
+        {
+          "title": "HACTECH 1",
+          "image": "projects/02-branding/01-hactech/1798302022666-a1f80d.png",
+          "width": 4689,
+          "height": 3126
+        },
+        {
+          "title": "HACTECH 1",
+          "image": "projects/02-branding/01-hactech/1798302919636-d79890.png",
+          "width": 4689,
+          "height": 3126
+        },
+        {
+          "title": "HACTECH 2",
+          "image": "projects/02-branding/01-hactech/1798302875815-e1503b.png",
+          "width": 6250,
+          "height": 2473
+        },
+        {
+          "title": "HACTECH 3",
+          "image": "projects/02-branding/01-hactech/1798302875889-3a40c5.png",
+          "width": 6251,
+          "height": 3808
+        },
+        {
+          "title": "HACTECH 4",
+          "image": "projects/02-branding/01-hactech/1798302875997-427cd5.png",
+          "width": 6251,
+          "height": 4168
+        },
+        {
+          "title": "HACTECH 5",
+          "image": "projects/02-branding/01-hactech/1798302876116-dc7bdf.png",
+          "width": 1024,
+          "height": 1536
+        },
+        {
+          "title": "HACTECH 6",
+          "image": "projects/02-branding/01-hactech/1798302876141-2b82f9.png",
+          "width": 1254,
+          "height": 1254
+        }
+      ]
+    },
+    {
+      "id": "craft",
+      "meta": {
+        "id": "craft",
+        "chapter": "other",
+        "title": "Tạp chí thời trang",
+        "tag": "BOOK / ILLUSTRATION",
+        "desc": "",
+        "deliverables": "Book layout · Illustration · Bìa sách",
+        "color": "#ebd8d9",
+        "ink": "#32252b"
+      },
+      "items": [
+        {
+          "title": "tạp chí",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445756528-08b276.png",
+          "width": 2480,
+          "height": 3508
+        },
+        {
+          "title": "tạp chí",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445863940-5b1789.png",
+          "width": 2480,
+          "height": 3508
+        },
+        {
+          "title": "pofolio-07",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445908789-28d655.png",
+          "width": 6251,
+          "height": 3407
+        },
+        {
+          "title": "chot62",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869860-0f41c7.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot68",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869952-b4b5b2.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot67",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870096-c336bb.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot66",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870245-27ee88.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot63",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870749-9ae5e4.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot64",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870616-03b4a7.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "chot65",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870417-6d80a9.png",
+          "width": 4961,
+          "height": 3508
+        },
+        {
+          "title": "9_a_5",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945251-c0a7b7.png",
+          "width": 2424,
+          "height": 1818
+        },
+        {
+          "title": "9_a_4",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945319-49d4e2.png",
+          "width": 2424,
+          "height": 1818
+        },
+        {
+          "title": "9_a_3",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945386-1b05d1.png",
+          "width": 2424,
+          "height": 1818
+        },
+        {
+          "title": "9_a_2",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945454-e6c196.png",
+          "width": 2424,
+          "height": 1818
+        },
+        {
+          "title": "9_a_7",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945541-e91fb9.png",
+          "width": 2424,
+          "height": 1818
+        },
+        {
+          "title": "9_a_6",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945608-a2878b.png",
+          "width": 2424,
+          "height": 1818
         }
       ]
     },
@@ -295,75 +797,6 @@ window.PROJECT_MANIFEST = {
           "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
           "width": 1200,
           "height": 1200
-        }
-      ]
-    },
-    {
-      "id": "media-2",
-      "meta": {
-        "id": "media-2",
-        "chapter": "social",
-        "title": "TOSHIKO",
-        "tag": " SOCIAL",
-        "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
-        "deliverables": "Banner · Poster social ",
-        "color": "#1714c2",
-        "ink": "#fff4e8"
-      },
-      "items": [
-        {
-          "title": "TOSIKO (1)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (4)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (5)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (6)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (7)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (8)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (9)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (2)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (3)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
-          "width": 600,
-          "height": 600
         }
       ]
     },
@@ -683,132 +1116,6 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "social",
-      "meta": {
-        "id": "social",
-        "chapter": "social",
-        "title": "SEFA",
-        "tag": "SOCIAL MEDIA DESIGN",
-        "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA ",
-        "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
-        "color": "#0aa9ff",
-        "ink": "#16313e"
-      },
-      "items": [
-        {
-          "title": "SOCIAL1",
-          "image": "projects/04-social/01-social-post/1798441005930-c70e51.png",
-          "width": 1000,
-          "height": 630
-        },
-        {
-          "title": "SOCIAL 5",
-          "image": "projects/04-social/01-social-post/1798441005920-e8d366.png",
-          "width": 901,
-          "height": 901
-        },
-        {
-          "title": "SOCIAL6",
-          "image": "projects/04-social/01-social-post/1798441005940-d591df.png",
-          "width": 1000,
-          "height": 630
-        },
-        {
-          "title": "SOCIAL 2",
-          "image": "projects/04-social/01-social-post/1798441005950-8ef755.png",
-          "width": 901,
-          "height": 604
-        },
-        {
-          "title": "SOCIAL 3",
-          "image": "projects/04-social/01-social-post/1798441005958-4c6fde.png",
-          "width": 901,
-          "height": 901
-        },
-        {
-          "title": "SOCIAL 4",
-          "image": "projects/04-social/01-social-post/1798441005970-a0238f.png",
-          "width": 901,
-          "height": 901
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "meta": {
-        "id": "other",
-        "chapter": "other",
-        "title": "Khu Phố Văn Hóa",
-        "tag": "GAME ART / GRADUATION PROJECT",
-        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
-        "deliverables": "Game art · Environment · Character design · UI",
-        "color": "#edd8a3",
-        "ink": "#2d3323"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/07-other/01-khu-pho-van-hoa/01-cover.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 2",
-          "image": "projects/07-other/01-khu-pho-van-hoa/02-game-2.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 4",
-          "image": "projects/07-other/01-khu-pho-van-hoa/03-game-4.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 5",
-          "image": "projects/07-other/01-khu-pho-van-hoa/04-game-5.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 1",
-          "image": "projects/07-other/01-khu-pho-van-hoa/05-game-1.jpg",
-          "width": 1012,
-          "height": 1800
-        },
-        {
-          "title": "game 7",
-          "image": "projects/07-other/01-khu-pho-van-hoa/06-game-7.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 8",
-          "image": "projects/07-other/01-khu-pho-van-hoa/07-game-8.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 9",
-          "image": "projects/07-other/01-khu-pho-van-hoa/08-game-9.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 10",
-          "image": "projects/07-other/01-khu-pho-van-hoa/09-game-10.jpg",
-          "width": 1800,
-          "height": 1005
-        },
-        {
-          "title": "game 11",
-          "image": "projects/07-other/01-khu-pho-van-hoa/10-game-11.jpg",
-          "width": 1800,
-          "height": 1454
-        }
-      ]
-    },
-    {
       "id": "packing",
       "meta": {
         "id": "packing",
@@ -866,28 +1173,39 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "motion",
+      "id": "du-an-moi-my6zcedb",
       "meta": {
-        "id": "motion",
-        "chapter": "motion",
-        "title": "Tò Te Tí",
-        "tag": "MOTION GRAPHICS",
-        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
-        "deliverables": "Motion graphics · Visual development · Video preview",
-        "color": "#211a4a",
-        "ink": "#f0eeff"
+        "id": "du-an-moi-my6zcedb",
+        "chapter": "media",
+        "title": "Quả Chanh",
+        "tag": "MOTION",
+        "desc": "",
+        "deliverables": "video",
+        "color": "#af0bb1",
+        "ink": "#eefe16"
       },
       "items": [
         {
-          "title": "tò te tí",
-          "video": "projects/06-motion/01-to-te-ti/1798443441956-6f901b.mp4"
+          "title": "quả chanh (2)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444428270-49a7d1.jpg",
+          "width": 1920,
+          "height": 1080
         },
         {
-          "title": "cover",
-          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
-          "width": 1800,
-          "height": 1668,
-          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
+          "title": "quả chanh (1)",
+          "video": "projects/manager/du-an-moi-my6zcedb/1798444414416-cedb83.mp4"
+        },
+        {
+          "title": "quả chanh (2)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444417623-1858d0.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "title": "quả chanh (1)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444417710-d96321.jpg",
+          "width": 1921,
+          "height": 1080
         }
       ]
     },
@@ -937,42 +1255,56 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "du-an-moi-my6zcedb",
+      "id": "social",
       "meta": {
-        "id": "du-an-moi-my6zcedb",
-        "chapter": "media",
-        "title": "Quả Chanh",
-        "tag": "MOTION",
-        "desc": "",
-        "deliverables": "video",
-        "color": "#af0bb1",
-        "ink": "#eefe16"
+        "id": "social",
+        "chapter": "social",
+        "title": "SEFA",
+        "tag": "SOCIAL MEDIA DESIGN",
+        "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA ",
+        "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
+        "color": "#0aa9ff",
+        "ink": "#16313e"
       },
       "items": [
         {
-          "title": "quả chanh (2)",
-          "image": "projects/manager/du-an-moi-my6zcedb/1798444428270-49a7d1.jpg",
-          "width": 1920,
-          "height": 1080
+          "title": "SOCIAL1",
+          "image": "projects/04-social/01-social-post/1798441005930-c70e51.png",
+          "width": 1000,
+          "height": 630
         },
         {
-          "title": "quả chanh (1)",
-          "video": "projects/manager/du-an-moi-my6zcedb/1798444414416-cedb83.mp4"
+          "title": "SOCIAL 5",
+          "image": "projects/04-social/01-social-post/1798441005920-e8d366.png",
+          "width": 901,
+          "height": 901
         },
         {
-          "title": "quả chanh (2)",
-          "image": "projects/manager/du-an-moi-my6zcedb/1798444417623-1858d0.jpg",
-          "width": 1920,
-          "height": 1080
+          "title": "SOCIAL6",
+          "image": "projects/04-social/01-social-post/1798441005940-d591df.png",
+          "width": 1000,
+          "height": 630
         },
         {
-          "title": "quả chanh (1)",
-          "image": "projects/manager/du-an-moi-my6zcedb/1798444417710-d96321.jpg",
-          "width": 1921,
-          "height": 1080
+          "title": "SOCIAL 2",
+          "image": "projects/04-social/01-social-post/1798441005950-8ef755.png",
+          "width": 901,
+          "height": 604
+        },
+        {
+          "title": "SOCIAL 3",
+          "image": "projects/04-social/01-social-post/1798441005958-4c6fde.png",
+          "width": 901,
+          "height": 901
+        },
+        {
+          "title": "SOCIAL 4",
+          "image": "projects/04-social/01-social-post/1798441005970-a0238f.png",
+          "width": 901,
+          "height": 901
         }
       ]
     }
   ],
-  "version": "2e00c11420eb825899cba340c34c7fabf67a4ebad0967d4f931ace219643262e"
+  "version": "4106d79c7a79415e007a1deb0c341412ca457e49ce384c8df9c381059c1c3c71"
 };

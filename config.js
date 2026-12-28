@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   "hero": "assets/home-placeholder.gif",
   "heroSecondary": "assets/brand-1.jpg",
   "cvPhoto": "assets/v16/bac-portrait.jpg",
-  "behance": "https://www.behance.net/gallery/245518915/CV-2026",
+  "behance": "https://www.behance.net/gallery/260570715/CV-2027",
   "email": "bac712.world@gmail.com",
   "skills": [
     "Thiết kế nhận diện",
@@ -71,20 +71,22 @@ window.PORTFOLIO = {
     "Nhiếp ảnh"
   ],
   "projectOrder": [
-    "branding",
+    "other",
     "other-2",
+    "motion",
+    "media-2",
+    "du-an-moi-my713mz1",
+    "branding",
+    "craft",
     "craft-2",
     "du-an-moi-my6wtaji",
-    "media-2",
     "logo-2",
     "packing-2",
     "logo",
-    "social",
-    "other",
     "packing",
-    "motion",
+    "du-an-moi-my6zcedb",
     "motion-2",
-    "du-an-moi-my6zcedb"
+    "social"
   ],
   "chapters": [
     {
@@ -231,6 +233,226 @@ window.PORTFOLIO = {
       "title": "Social Post",
       "sub": "Digital / social graphics",
       "projects": [
+        {
+          "id": "media-2",
+          "title": "TOSHIKO",
+          "tag": " SOCIAL",
+          "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
+          "deliverables": "Banner · Poster social ",
+          "color": "#1714c2",
+          "ink": "#fff4e8",
+          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
+          "video": "",
+          "gallery": [
+            {
+              "title": "TOSIKO (4)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (5)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (6)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (7)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (8)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (9)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (2)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (3)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "folder": "projects/03-media/02-campaign-visuals"
+        },
+        {
+          "id": "du-an-moi-my713mz1",
+          "title": "Banner thẩm mỹ",
+          "tag": "banner",
+          "desc": "",
+          "deliverables": "banner",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "projects/manager/du-an-moi-my713mz1/1798447563108-58da89.jpg",
+          "video": "",
+          "gallery": [
+            {
+              "title": "tm (20)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563080-40d189.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (1)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563132-2907a6.png",
+              "width": 900,
+              "height": 900
+            },
+            {
+              "title": "tm (2)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563148-bb9ef1.jpg",
+              "width": 1226,
+              "height": 468
+            },
+            {
+              "title": "tm (2)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563178-3bb5d5.png",
+              "width": 3333,
+              "height": 3333
+            },
+            {
+              "title": "tm (3)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563292-d0b81f.jpg",
+              "width": 465,
+              "height": 465
+            },
+            {
+              "title": "tm (3)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563310-069ed4.png",
+              "width": 1350,
+              "height": 1080
+            },
+            {
+              "title": "tm (4)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563334-9d0785.jpg",
+              "width": 463,
+              "height": 463
+            },
+            {
+              "title": "tm (4)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563349-1893aa.png",
+              "width": 1080,
+              "height": 1350
+            },
+            {
+              "title": "tm (5)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563371-c19f33.jpg",
+              "width": 1224,
+              "height": 466
+            },
+            {
+              "title": "tm (5)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563400-e9e065.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (6)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563420-ef9ffb.png",
+              "width": 1350,
+              "height": 1080
+            },
+            {
+              "title": "tm (7)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563444-291a8f.png",
+              "width": 747,
+              "height": 748
+            },
+            {
+              "title": "tm (8)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563457-39baeb.png",
+              "width": 2048,
+              "height": 2048
+            },
+            {
+              "title": "tm (9)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563508-7cb350.png",
+              "width": 598,
+              "height": 900
+            },
+            {
+              "title": "tm (10)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563518-8cc476.png",
+              "width": 900,
+              "height": 900
+            },
+            {
+              "title": "tm (11)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563532-b04b47.png",
+              "width": 900,
+              "height": 900
+            },
+            {
+              "title": "tm (12)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563550-14296e.png",
+              "width": 900,
+              "height": 900
+            },
+            {
+              "title": "tm (13)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563563-59cd83.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (14)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563585-e228ac.png",
+              "width": 900,
+              "height": 900
+            },
+            {
+              "title": "tm (15)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563599-7b832e.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (16)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563619-af0b90.png",
+              "width": 3320,
+              "height": 1263
+            },
+            {
+              "title": "tm (17)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563672-6a8797.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (18)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563692-ca6071.png",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "tm (19)",
+              "image": "projects/manager/du-an-moi-my713mz1/1798447563715-faf93f.png",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my713mz1"
+        },
         {
           "id": "craft-2",
           "title": "Oliva",
@@ -390,68 +612,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/manager/du-an-moi-my6wtaji"
-        },
-        {
-          "id": "media-2",
-          "title": "TOSHIKO",
-          "tag": " SOCIAL",
-          "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
-          "deliverables": "Banner · Poster social ",
-          "color": "#1714c2",
-          "ink": "#fff4e8",
-          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
-          "video": "",
-          "gallery": [
-            {
-              "title": "TOSIKO (4)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (5)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (6)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (7)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (8)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (9)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (2)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
-              "width": 600,
-              "height": 600
-            },
-            {
-              "title": "TOSIKO (3)",
-              "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
-              "width": 600,
-              "height": 600
-            }
-          ],
-          "folder": "projects/03-media/02-campaign-visuals"
         },
         {
           "id": "logo-2",
@@ -884,6 +1044,130 @@ window.PORTFOLIO = {
       "sub": "Games & experiments",
       "projects": [
         {
+          "id": "other",
+          "title": "Khu Phố Văn Hóa",
+          "tag": "GAME ART / GRADUATION PROJECT",
+          "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
+          "deliverables": "Game art · Environment · Character design · UI",
+          "color": "#edd8a3",
+          "ink": "#2d3323",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446521587-efc06f.png",
+          "video": "",
+          "gallery": [
+            {
+              "title": "game (2)",
+              "video": "projects/07-other/01-khu-pho-van-hoa/1798447204513-cd8f56.mp4"
+            },
+            {
+              "title": "game (1)",
+              "video": "projects/07-other/01-khu-pho-van-hoa/1798446934228-d3004a.mp4"
+            },
+            {
+              "title": "game (1)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446606336-de7af9.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "game (3)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446607094-ed3408.png",
+              "width": 2333,
+              "height": 4320
+            },
+            {
+              "title": "game (8)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446606457-3c4dcb.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "game (7)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446606601-e71146.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "game (6)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446606706-38e9c9.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "game (5)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446606852-338634.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "game (2)",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446607200-d9e9a7.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "rr ps5",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446765692-7a13b2.png",
+              "width": 3282,
+              "height": 1925
+            },
+            {
+              "title": "rr ps6",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446765765-c74b7f.png",
+              "width": 3282,
+              "height": 1925
+            },
+            {
+              "title": "demo 4",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446808118-e83ded.png",
+              "width": 2754,
+              "height": 1536
+            },
+            {
+              "title": "stande_in chiều rộng 16, chiều dài scale",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446765592-2a1e6b.png",
+              "width": 1701,
+              "height": 4535
+            },
+            {
+              "title": "demo1",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446816931-9e6562.png",
+              "width": 2608,
+              "height": 1600
+            },
+            {
+              "title": "demo2",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446830587-08b262.png",
+              "width": 2752,
+              "height": 1536
+            },
+            {
+              "title": "HOME_1",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446838005-746b22.png",
+              "width": 7680,
+              "height": 4320
+            },
+            {
+              "title": "Khu tập thể",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446842708-460526.png",
+              "width": 15000,
+              "height": 8437
+            },
+            {
+              "title": "trang chủ",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446855669-962be4.png",
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "title": "Artboard 1 copy",
+              "image": "projects/07-other/01-khu-pho-van-hoa/1798446894536-be266d.png",
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "folder": "projects/07-other/01-khu-pho-van-hoa"
+        },
+        {
           "id": "other-2",
           "title": "Dark Hours ",
           "tag": "GAME VISUALS",
@@ -944,72 +1228,108 @@ window.PORTFOLIO = {
           "folder": "projects/07-other/02-dark-hours-ta-muc"
         },
         {
-          "id": "other",
-          "title": "Khu Phố Văn Hóa",
-          "tag": "GAME ART / GRADUATION PROJECT",
-          "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
-          "deliverables": "Game art · Environment · Character design · UI",
-          "color": "#edd8a3",
-          "ink": "#2d3323",
-          "image": "projects/07-other/01-khu-pho-van-hoa/01-cover.jpg",
+          "id": "craft",
+          "title": "Tạp chí thời trang",
+          "tag": "BOOK / ILLUSTRATION",
+          "desc": "",
+          "deliverables": "Book layout · Illustration · Bìa sách",
+          "color": "#ebd8d9",
+          "ink": "#32252b",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445756528-08b276.png",
           "video": "",
           "gallery": [
             {
-              "title": "game 2",
-              "image": "projects/07-other/01-khu-pho-van-hoa/02-game-2.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "tạp chí",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445863940-5b1789.png",
+              "width": 2480,
+              "height": 3508
             },
             {
-              "title": "game 4",
-              "image": "projects/07-other/01-khu-pho-van-hoa/03-game-4.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "pofolio-07",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445908789-28d655.png",
+              "width": 6251,
+              "height": 3407
             },
             {
-              "title": "game 5",
-              "image": "projects/07-other/01-khu-pho-van-hoa/04-game-5.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "chot62",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869860-0f41c7.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 1",
-              "image": "projects/07-other/01-khu-pho-van-hoa/05-game-1.jpg",
-              "width": 1012,
-              "height": 1800
+              "title": "chot68",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869952-b4b5b2.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 7",
-              "image": "projects/07-other/01-khu-pho-van-hoa/06-game-7.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "chot67",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870096-c336bb.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 8",
-              "image": "projects/07-other/01-khu-pho-van-hoa/07-game-8.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "chot66",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870245-27ee88.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 9",
-              "image": "projects/07-other/01-khu-pho-van-hoa/08-game-9.jpg",
-              "width": 1800,
-              "height": 1012
+              "title": "chot63",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870749-9ae5e4.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 10",
-              "image": "projects/07-other/01-khu-pho-van-hoa/09-game-10.jpg",
-              "width": 1800,
-              "height": 1005
+              "title": "chot64",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870616-03b4a7.png",
+              "width": 4961,
+              "height": 3508
             },
             {
-              "title": "game 11",
-              "image": "projects/07-other/01-khu-pho-van-hoa/10-game-11.jpg",
-              "width": 1800,
-              "height": 1454
+              "title": "chot65",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870417-6d80a9.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "9_a_5",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945251-c0a7b7.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_4",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945319-49d4e2.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_3",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945386-1b05d1.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_2",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945454-e6c196.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_7",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945541-e91fb9.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_6",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945608-a2878b.png",
+              "width": 2424,
+              "height": 1818
             }
           ],
-          "folder": "projects/07-other/01-khu-pho-van-hoa"
+          "folder": "projects/08-craft/01-co-be-quang-khan-do"
         }
       ]
     },
