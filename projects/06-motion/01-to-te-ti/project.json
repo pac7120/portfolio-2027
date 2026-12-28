@@ -6,5 +6,6 @@
   "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
   "deliverables": "Motion graphics · Visual development · Video preview",
   "color": "#211a4a",
-  "ink": "#f0eeff"
+  "ink": "#f0eeff",
+  "hidden": false
 }

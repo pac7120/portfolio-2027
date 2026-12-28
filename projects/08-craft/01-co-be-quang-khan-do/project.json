@@ -6,5 +6,6 @@
   "desc": "Minh họa và dàn trang truyện cổ tích với màu nước nhẹ, nhân vật biểu cảm và không gian mang chất cổ tích.",
   "deliverables": "Book layout · Illustration · Bìa sách",
   "color": "#ebd8d9",
-  "ink": "#32252b"
+  "ink": "#32252b",
+  "hidden": false
 }

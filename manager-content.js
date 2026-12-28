@@ -1,0 +1,8 @@
+/* Public display adjustments only. No administrative controls. */
+(()=>{const data={"overrides":[],"fonts":[]};
+const route=()=>{let h=location.hash.slice(1);return /^(project\/|about$|background$|playground$)/.test(h)?h:'home'};
+if(data.fonts.length){let style=document.createElement('style');style.id='bac-visual-fonts';style.textContent=data.fonts.map(f=>'@font-face{font-family:"'+f.alias+'";src:url("'+f.path+'");font-display:swap;}').join('\n');document.head.append(style)}
+let pending=false;const apply=()=>{pending=false;const r=route();for(const o of data.overrides){if(o.route!==r)continue;let e;try{e=document.querySelector(o.selector)}catch{}if(!e)continue;if(typeof o.text==='string'){const n=e.childNodes[o.nodeIndex]||Array.from(e.childNodes).find(n=>n.nodeType===3&&n.textContent.trim());if(n?.nodeType===3&&n.textContent!==o.text)n.textContent=o.text}
+for(const [k,v] of Object.entries(o.styles||{}))if(e.style.getPropertyValue(k)!==v)e.style.setProperty(k,v,'important');
+if(o.media){if(o.media.attr==='background-image'){let v='url("'+o.media.path+'")';if(e.style.backgroundImage!==v)e.style.setProperty('background-image',v,'important')}else if(e.getAttribute(o.media.attr)!==o.media.path)e.setAttribute(o.media.attr,o.media.path)}}};
+const schedule=()=>{if(!pending){pending=true;requestAnimationFrame(apply)}};window.addEventListener('hashchange',()=>{schedule();setTimeout(schedule,800)});const begin=()=>{apply();new MutationObserver(schedule).observe(document.body,{subtree:true,childList:true,characterData:true});setTimeout(schedule,1000)};document.readyState==='loading'?document.addEventListener('DOMContentLoaded',begin):begin();})();

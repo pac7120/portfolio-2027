@@ -2,7 +2,7 @@
 (function(){"use strict";
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],E=(t,c,txt)=>{let e=document.createElement(t);if(c)e.className=c;if(txt!==undefined)e.textContent=txt;return e;},pad=n=>String(n).padStart(2,"0"),clone=x=>JSON.parse(JSON.stringify(x)),norm=x=>String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/gi,"d").toLowerCase(),wait=n=>new Promise(r=>setTimeout(r,n)),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 let data=clone(window.PORTFOLIO),catalog=[],route="home",filter="all",query="",revision="",routeBusy=false,current=null,viewIndex=0,origin=null,playTimer=0,closing=false,zoomed=false,draft,obs;
-const storageKey="bac-atelier-a1";try{const d=JSON.parse(localStorage.getItem(storageKey)||"null");if(d?.chapters?.length===8)data=d;}catch{}
+const storageKey="bac-manager-"+(window.PROJECT_MANIFEST?.version||"v1");try{const d=JSON.parse(localStorage.getItem(storageKey)||"null");if(d?.chapters?.length===8)data=d;}catch{}
 if(data.behance==="https://www.behance.net/bcnguynxun5")data.behance=window.PORTFOLIO.behance;if(data.cvPhoto==="assets/portrait.jpg"||data.cvPhoto==="assets/v6/cv-portrait.jpg")data.cvPhoto=window.PORTFOLIO.cvPhoto;
 let reduced=false;try{reduced=localStorage.getItem("a1-reduced")==="1"}catch{}const mediaReduced=matchMedia("(prefers-reduced-motion:reduce)"),off=()=>reduced||mediaReduced.matches;
 function setMotion(){document.documentElement.dataset.motion=off()?"reduced":"full";$("#motion").setAttribute("aria-pressed",String(off()));window.A1Scenes?.refresh();}
@@ -107,7 +107,7 @@ function pollManifest(){if(viewer.open||$("#editor").open||!["file:","http:"].in
 
 /* A2 – editorial project interiors. Original A1 motion and WebGL remain. */
 let workReturn=0,projectActive=null,projectObserver;
-const projectSequence=()=>[...catalog].sort((a,b)=>{const rank=p=>{let n=selectedIDs.indexOf(p.id);return n<0?50+catalog.indexOf(p):n};return rank(a)-rank(b)});
+const projectSequence=()=>[...catalog].sort((a,b)=>{const rank=p=>{let n=(data.projectOrder||selectedIDs).indexOf(p.id);return n<0?50+catalog.indexOf(p):n};return rank(a)-rank(b)});
 const shade=(hex,mix=.13,base=[19,21,20])=>{let v=(hex||"#364739").replace("#","");if(v.length!==6||!/^[a-f0-9]+$/i.test(v))v="364739";return "rgb("+[0,2,4].map((k,i)=>Math.round(parseInt(v.slice(k,k+2),16)*mix+base[i]*(1-mix))).join(",")+")"};
 const tint=p=>shade(p.color,.30,[255,250,239]);
 const projectNumber=p=>pad(projectSequence().findIndex(x=>x.id===p.id)+1);

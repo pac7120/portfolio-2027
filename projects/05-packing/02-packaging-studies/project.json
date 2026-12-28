@@ -6,5 +6,6 @@
   "desc": "Tuyển chọn đồ họa bao bì và nhãn sản phẩm. Các thiết kế thể hiện cách dàn thông tin, màu nhận diện và hình ảnh trên nhiều loại vật phẩm.",
   "deliverables": "Bao bì · Túi giấy · Tem nhãn",
   "color": "#203959",
-  "ink": "#f7f4e9"
+  "ink": "#f7f4e9",
+  "hidden": false
 }

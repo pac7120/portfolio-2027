@@ -6,5 +6,6 @@
   "desc": "Tuyển chọn thiết kế sách học, tạp chí và đồ họa áo. Mỗi ấn phẩm sử dụng phân cấp chữ và hình ảnh phù hợp với mục đích truyền thông.",
   "deliverables": "Editorial · Dàn trang sách · Apparel graphics",
   "color": "#e3ddcf",
-  "ink": "#242a29"
+  "ink": "#242a29",
+  "hidden": false
 }

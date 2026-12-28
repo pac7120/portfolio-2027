@@ -1,10 +1,11 @@
 {
   "id": "other-2",
   "chapter": "other",
-  "title": "Dark Hours / Tà Mực",
+  "title": "Dark Hours ",
   "tag": "GAME VISUALS",
   "desc": "Các dự án game sử dụng hai hướng thị giác khác nhau: tông tối và kịch tính ở Dark Hours, bố cục kể chuyện và chất liệu minh họa ở Tà Mực.",
   "deliverables": "Poster · Banner game · Game interface",
-  "color": "#232144",
-  "ink": "#f0ece9"
+  "color": "#080542",
+  "ink": "#f0ece9",
+  "hidden": false
 }

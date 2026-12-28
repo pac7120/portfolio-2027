@@ -21,7 +21,7 @@ experience:["02","WORK EXPERIENCE","Mỗi mốc ghi thời gian, nơi làm việ
 skills:["03","EDUCATION & SKILLS","Xem học vấn, kỹ năng nhận diện, bao bì, minh họa, motion và các công cụ sáng tạo. View Selected Work dẫn về sản phẩm để đối chiếu.",[".bg-lower h2",".bg-tags",".bg-end"]],
 playground:["01","DESIGN PLAYGROUND","Bấm một hình để khám phá thử nghiệm hoặc tác phẩm toàn màn hình.",[".play-title h1",".play-item"]]
 };
-let enabled=true;try{enabled=localStorage.getItem("bac-visitor-guide-disabled")!=="1"}catch{}
+let enabled=true;try{enabled=(localStorage.getItem("bac-visitor-guide-disabled")===null?enabled:localStorage.getItem("bac-visitor-guide-disabled")!=="1")}catch{}
 let active=null,visit=null,dismissed=false,holdStart=0,timer=0,raf=0,shown=0,offerContact=false,lastPage=body.dataset.page||"home",lastActivity=performance.now(),queueViewer=()=>{};
 const toggle=document.createElement("button");toggle.id="v17-guide-toggle";toggle.type="button";toggle.innerHTML='<span aria-hidden="true">◎</span><small>Guide on</small>';document.getElementById("soundControl")?.append(toggle);
 const shell=document.createElement("div");shell.id="v17-guide-note";shell.setAttribute("role","region");shell.setAttribute("aria-label","Hướng dẫn trải nghiệm");shell.innerHTML='<span id="v17-guide-num"></span><strong id="v17-guide-title"></strong><p id="v17-guide-text" aria-live="polite"></p><div class="v19-guide-actions"><a id="v20-guide-facebook" hidden href="https://www.facebook.com/best.garen.376" target="_blank" rel="noopener">Facebook ↗</a><button id="v19-contact-go" type="button" hidden>Đến liên hệ ↗</button><button id="v17-note-close" aria-label="Đã hiểu, đóng chú thích">Đã hiểu <span>↗</span></button></div>';body.append(shell);

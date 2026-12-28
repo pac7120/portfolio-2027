@@ -6,5 +6,6 @@
   "desc": "Thiết kế bao bì kết hợp hình ảnh vùng cao, nhân vật minh họa, mảng hình cách điệu và bảng màu gợi cảnh quan Tây Bắc.",
   "deliverables": "Mặt bao bì · Minh họa · Biến thể trình bày",
   "color": "#d5e5df",
-  "ink": "#142e2a"
+  "ink": "#142e2a",
+  "hidden": false
 }

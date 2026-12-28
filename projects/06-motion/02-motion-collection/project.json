@@ -6,5 +6,6 @@
   "desc": "Bộ sưu tập intro, chuyển động hình ảnh và thực nghiệm gồm FIND Way, Quả Chanh, Rắn Rối và Dark Hours. Video trên portfolio là đoạn xem trước tối ưu cho web.",
   "deliverables": "Intro · Video editing · Motion studies",
   "color": "#f2eddf",
-  "ink": "#172321"
+  "ink": "#172321",
+  "hidden": false
 }
