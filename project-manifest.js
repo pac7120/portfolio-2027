@@ -170,476 +170,6 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "packing",
-      "meta": {
-        "id": "packing",
-        "chapter": "packing",
-        "title": "Trà Tà Xùa",
-        "tag": "PACKAGING / ILLUSTRATION",
-        "desc": "Thiết kế bao bì kết hợp hình ảnh vùng cao, nhân vật minh họa, mảng hình cách điệu và bảng màu gợi cảnh quan Tây Bắc.",
-        "deliverables": "Mặt bao bì · Minh họa · Biến thể trình bày",
-        "color": "#d5e5df",
-        "ink": "#142e2a"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/05-packing/01-tra-ta-xua/01-cover.jpg",
-          "width": 1800,
-          "height": 1400
-        },
-        {
-          "title": "tea 2",
-          "image": "projects/05-packing/01-tra-ta-xua/02-tea-2.jpg",
-          "width": 1800,
-          "height": 1400
-        },
-        {
-          "title": "tea 3",
-          "image": "projects/05-packing/01-tra-ta-xua/03-tea-3.jpg",
-          "width": 908,
-          "height": 908
-        },
-        {
-          "title": "tea 4",
-          "image": "projects/05-packing/01-tra-ta-xua/04-tea-4.jpg",
-          "width": 908,
-          "height": 908
-        }
-      ]
-    },
-    {
-      "id": "other",
-      "meta": {
-        "id": "other",
-        "chapter": "other",
-        "title": "Khu Phố Văn Hóa",
-        "tag": "GAME ART / GRADUATION PROJECT",
-        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
-        "deliverables": "Game art · Environment · Character design · UI",
-        "color": "#edd8a3",
-        "ink": "#2d3323"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/07-other/01-khu-pho-van-hoa/01-cover.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 2",
-          "image": "projects/07-other/01-khu-pho-van-hoa/02-game-2.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 4",
-          "image": "projects/07-other/01-khu-pho-van-hoa/03-game-4.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 5",
-          "image": "projects/07-other/01-khu-pho-van-hoa/04-game-5.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 1",
-          "image": "projects/07-other/01-khu-pho-van-hoa/05-game-1.jpg",
-          "width": 1012,
-          "height": 1800
-        },
-        {
-          "title": "game 7",
-          "image": "projects/07-other/01-khu-pho-van-hoa/06-game-7.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 8",
-          "image": "projects/07-other/01-khu-pho-van-hoa/07-game-8.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 9",
-          "image": "projects/07-other/01-khu-pho-van-hoa/08-game-9.jpg",
-          "width": 1800,
-          "height": 1012
-        },
-        {
-          "title": "game 10",
-          "image": "projects/07-other/01-khu-pho-van-hoa/09-game-10.jpg",
-          "width": 1800,
-          "height": 1005
-        },
-        {
-          "title": "game 11",
-          "image": "projects/07-other/01-khu-pho-van-hoa/10-game-11.jpg",
-          "width": 1800,
-          "height": 1454
-        }
-      ]
-    },
-    {
-      "id": "motion",
-      "meta": {
-        "id": "motion",
-        "chapter": "motion",
-        "title": "Tò Te Tí",
-        "tag": "MOTION GRAPHICS",
-        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
-        "deliverables": "Motion graphics · Visual development · Video preview",
-        "color": "#211a4a",
-        "ink": "#f0eeff"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
-          "width": 1800,
-          "height": 1668,
-          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
-        },
-        {
-          "title": "motion toteti",
-          "image": "projects/06-motion/01-to-te-ti/02-motion-toteti.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      ]
-    },
-    {
-      "id": "logo",
-      "meta": {
-        "id": "logo",
-        "chapter": "logo",
-        "title": "Vạn Thuận Phát",
-        "tag": "LOGO DESIGN",
-        "desc": "Hình tượng hổ được phát triển thành biểu trưng mạnh mẽ, kết hợp mảng hình cách điệu với các phương án màu xanh đậm, vàng và đơn sắc. Bộ hình cho thấy khả năng chuyển đổi màu sắc trong các bối cảnh ứng dụng khác nhau.",
-        "deliverables": "Logo chính · Biến thể màu · Trình bày nhận diện",
-        "color": "#171839",
-        "ink": "#f0f0e6"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/01-logo/01-van-thuan-phat/01-cover.jpg",
-          "width": 1800,
-          "height": 1350
-        },
-        {
-          "title": "logo vtp 1",
-          "image": "projects/01-logo/01-van-thuan-phat/02-logo-vtp-1.jpg",
-          "width": 1800,
-          "height": 1800
-        },
-        {
-          "title": "logo vtp 3",
-          "image": "projects/01-logo/01-van-thuan-phat/03-logo-vtp-3.jpg",
-          "width": 1342,
-          "height": 1800
-        },
-        {
-          "title": "logo vtp 4",
-          "image": "projects/01-logo/01-van-thuan-phat/04-logo-vtp-4.jpg",
-          "width": 1342,
-          "height": 1800
-        },
-        {
-          "title": "logo vtp 5",
-          "image": "projects/01-logo/01-van-thuan-phat/05-logo-vtp-5.jpg",
-          "width": 1342,
-          "height": 1800
-        }
-      ]
-    },
-    {
-      "id": "logo-2",
-      "meta": {
-        "id": "logo-2",
-        "chapter": "logo",
-        "title": "NEU Global Study",
-        "tag": "LOGO & SOCIAL",
-        "desc": "Biểu trưng tròn và hình ảnh quả địa cầu gợi liên kết quốc tế. Hệ thống cover dùng bảng màu xanh, mô-típ học tập và đồ họa tuyến tính.",
-        "deliverables": "Biểu trưng · Cover mạng xã hội",
-        "color": "#dbe8f0",
-        "ink": "#172333"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/01-logo/02-neu-global-study/01-cover.jpg",
-          "width": 1800,
-          "height": 685
-        },
-        {
-          "title": "logo neu",
-          "image": "projects/01-logo/02-neu-global-study/02-logo-neu.jpg",
-          "width": 1800,
-          "height": 1800
-        }
-      ]
-    },
-    {
-      "id": "media-2",
-      "meta": {
-        "id": "media-2",
-        "chapter": "social",
-        "title": "TOSHIKO",
-        "tag": " SOCIAL",
-        "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
-        "deliverables": "Banner · Poster social ",
-        "color": "#1714c2",
-        "ink": "#fff4e8"
-      },
-      "items": [
-        {
-          "title": "TOSIKO (1)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (4)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (5)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (6)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (7)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (8)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (9)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (2)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
-          "width": 600,
-          "height": 600
-        },
-        {
-          "title": "TOSIKO (3)",
-          "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
-          "width": 600,
-          "height": 600
-        }
-      ]
-    },
-    {
-      "id": "social",
-      "meta": {
-        "id": "social",
-        "chapter": "social",
-        "title": "Social in motion",
-        "tag": "SOCIAL MEDIA DESIGN",
-        "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA và nhóm quảng cáo sản phẩm / dịch vụ. Tập trung vào bố cục thông tin, hình ảnh chính, màu nhận diện và điểm nhấn kêu gọi hành động.",
-        "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
-        "color": "#e7f0f5",
-        "ink": "#16313e"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/04-social/01-social-post/01-cover.jpg",
-          "width": 901,
-          "height": 604
-        },
-        {
-          "title": "social 02",
-          "image": "projects/04-social/01-social-post/02-social-02.jpg",
-          "width": 901,
-          "height": 901
-        },
-        {
-          "title": "social 03",
-          "image": "projects/04-social/01-social-post/03-social-03.jpg",
-          "width": 901,
-          "height": 901
-        },
-        {
-          "title": "social 04",
-          "image": "projects/04-social/01-social-post/04-social-04.jpg",
-          "width": 901,
-          "height": 901
-        },
-        {
-          "title": "social 05",
-          "image": "projects/04-social/01-social-post/05-social-05.jpg",
-          "width": 1000,
-          "height": 630
-        },
-        {
-          "title": "social 06",
-          "image": "projects/04-social/01-social-post/06-social-06.jpg",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "social 07",
-          "image": "projects/04-social/01-social-post/07-social-07.jpg",
-          "width": 900,
-          "height": 900
-        },
-        {
-          "title": "social 08",
-          "image": "projects/04-social/01-social-post/08-social-08.jpg",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "social 09",
-          "image": "projects/04-social/01-social-post/09-social-09.jpg",
-          "width": 1600,
-          "height": 609
-        },
-        {
-          "title": "social 10",
-          "image": "projects/04-social/01-social-post/10-social-10.jpg",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "social 11",
-          "image": "projects/04-social/01-social-post/11-social-11.jpg",
-          "width": 1600,
-          "height": 1600
-        },
-        {
-          "title": "social 12",
-          "image": "projects/04-social/01-social-post/12-social-12.jpg",
-          "width": 1200,
-          "height": 1400
-        },
-        {
-          "title": "media 8",
-          "image": "projects/04-social/01-social-post/13-media-8.jpg",
-          "width": 900,
-          "height": 900
-        }
-      ]
-    },
-    {
-      "id": "packing-2",
-      "meta": {
-        "id": "packing-2",
-        "chapter": "packing",
-        "title": "Packaging studies",
-        "tag": "PACKAGING DESIGN",
-        "desc": "Tuyển chọn đồ họa bao bì và nhãn sản phẩm. Các thiết kế thể hiện cách dàn thông tin, màu nhận diện và hình ảnh trên nhiều loại vật phẩm.",
-        "deliverables": "Bao bì · Túi giấy · Tem nhãn",
-        "color": "#203959",
-        "ink": "#f7f4e9"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/05-packing/02-packaging-studies/01-cover.jpg",
-          "width": 1800,
-          "height": 1063
-        },
-        {
-          "title": "media 4",
-          "image": "projects/05-packing/02-packaging-studies/02-media-4.jpg",
-          "width": 1800,
-          "height": 1220
-        },
-        {
-          "title": "pack 1",
-          "image": "projects/05-packing/02-packaging-studies/03-pack-1.jpg",
-          "width": 1560,
-          "height": 608
-        },
-        {
-          "title": "pack 2",
-          "image": "projects/05-packing/02-packaging-studies/04-pack-2.jpg",
-          "width": 1273,
-          "height": 1800
-        },
-        {
-          "title": "media 6",
-          "image": "projects/05-packing/02-packaging-studies/05-media-6.jpg",
-          "width": 1800,
-          "height": 1014
-        },
-        {
-          "title": "media 7",
-          "image": "projects/05-packing/02-packaging-studies/06-media-7.jpg",
-          "width": 1800,
-          "height": 1800
-        }
-      ]
-    },
-    {
-      "id": "motion-2",
-      "meta": {
-        "id": "motion-2",
-        "chapter": "motion",
-        "title": "Motion collection",
-        "tag": "VIDEO / ANIMATION",
-        "desc": "Bộ sưu tập intro, chuyển động hình ảnh và thực nghiệm gồm FIND Way, Quả Chanh, Rắn Rối và Dark Hours. Video trên portfolio là đoạn xem trước tối ưu cho web.",
-        "deliverables": "Intro · Video editing · Motion studies",
-        "color": "#f2eddf",
-        "ink": "#172321"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/06-motion/02-motion-collection/01-cover.jpg",
-          "width": 1280,
-          "height": 720,
-          "video": "projects/06-motion/02-motion-collection/01-cover.mp4"
-        },
-        {
-          "title": "motion lemon",
-          "image": "projects/06-motion/02-motion-collection/02-motion-lemon.jpg",
-          "width": 1280,
-          "height": 720,
-          "video": "projects/06-motion/02-motion-collection/02-motion-lemon.mp4"
-        },
-        {
-          "title": "motion ranroi",
-          "image": "projects/06-motion/02-motion-collection/03-motion-ranroi.jpg",
-          "width": 1280,
-          "height": 720,
-          "video": "projects/06-motion/02-motion-collection/03-motion-ranroi.mp4"
-        },
-        {
-          "title": "motion dark",
-          "image": "projects/06-motion/02-motion-collection/04-motion-dark.jpg",
-          "width": 1280,
-          "height": 720,
-          "video": "projects/06-motion/02-motion-collection/04-motion-dark.mp4"
-        }
-      ]
-    },
-    {
       "id": "du-an-moi-my6wtaji",
       "meta": {
         "id": "du-an-moi-my6wtaji",
@@ -767,7 +297,682 @@ window.PROJECT_MANIFEST = {
           "height": 1200
         }
       ]
+    },
+    {
+      "id": "media-2",
+      "meta": {
+        "id": "media-2",
+        "chapter": "social",
+        "title": "TOSHIKO",
+        "tag": " SOCIAL",
+        "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
+        "deliverables": "Banner · Poster social ",
+        "color": "#1714c2",
+        "ink": "#fff4e8"
+      },
+      "items": [
+        {
+          "title": "TOSIKO (1)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (4)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (5)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (6)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (7)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (8)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (9)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (2)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "title": "TOSIKO (3)",
+          "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
+          "width": 600,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "logo-2",
+      "meta": {
+        "id": "logo-2",
+        "chapter": "social",
+        "title": "karvemeilleur",
+        "tag": "BANNER",
+        "desc": "Bộ ấn phẩm được phát triển từ tinh thần streetwear cá tính, kết hợp typography mạnh mẽ, họa tiết graffiti và bảng màu tương phản cao. Mỗi thiết kế khai thác một sắc thái riêng phù hợp với đặc điểm của sản phẩm, đồng thời giữ sự nhất quán trong ngôn ngữ thị giác của thương hiệu. Bố cục ưu tiên hình ảnh trang phục và các góc nhìn trước – sau, giúp khách hàng dễ dàng tiếp cận thông tin sản phẩm, đồng thời tạo điểm nhấn nổi bật trên mạng xã hội.",
+        "deliverables": "banner",
+        "color": "#ffea00",
+        "ink": "#172333"
+      },
+      "items": [
+        {
+          "title": "karvemeilleur (20)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349788-a0452c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (16)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349766-b188d1.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (13)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349752-f03980.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (14)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349758-44cdb7.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (15)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349761-ed326a.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (17)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349772-ed81a5.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (18)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349778-255930.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (19)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349783-c87a42.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (21)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349794-a9a807.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (22)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349800-98150d.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (23)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349805-c50002.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (24)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349811-d52229.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (25)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349815-e2f7b1.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (26)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349821-674dcc.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (27)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349828-90412b.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (28)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349835-709071.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (29)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349842-15b995.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (30)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349848-72ae61.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (31)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349853-bad91c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (32)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349857-bf4c4c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (33)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349863-fc4fff.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (1)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349868-b94200.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (2)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349873-3eab78.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (3)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349877-9ab405.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (4)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349884-d53b5f.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (5)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349889-4d83e5.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (6)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349894-265eee.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (7)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349899-162fa6.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (8)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349904-f7c594.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (9)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349910-f51171.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (10)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349915-f44639.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (11)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349919-c0a7f0.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (12)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349924-c0fb2a.jpg",
+          "width": 206,
+          "height": 206
+        }
+      ]
+    },
+    {
+      "id": "packing-2",
+      "meta": {
+        "id": "packing-2",
+        "chapter": "packing",
+        "title": "NAVADO Packing",
+        "tag": "PACKAGING DESIGN",
+        "desc": "Tuyển chọn đồ họa bao bì và nhãn sản phẩm. Các thiết kế thể hiện cách dàn thông tin, màu nhận diện và hình ảnh trên nhiều loại vật phẩm.",
+        "deliverables": "Bao bì · Túi giấy · Tem nhãn",
+        "color": "#203959",
+        "ink": "#f7f4e9"
+      },
+      "items": [
+        {
+          "title": "navado (1)",
+          "image": "projects/05-packing/02-packaging-studies/1798441666887-57ba24.png",
+          "width": 6112,
+          "height": 3610
+        },
+        {
+          "title": "navado (1)",
+          "image": "projects/05-packing/02-packaging-studies/1798441677251-00c864.png",
+          "width": 6112,
+          "height": 3610
+        },
+        {
+          "title": "navado (2)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667011-cb177a.png",
+          "width": 5716,
+          "height": 3220
+        },
+        {
+          "title": "navado (3)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667112-69ce63.png",
+          "width": 3857,
+          "height": 4974
+        },
+        {
+          "title": "navado (4)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667215-782630.png",
+          "width": 3081,
+          "height": 3081
+        },
+        {
+          "title": "navado (5)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667277-5363b8.png",
+          "width": 3081,
+          "height": 3080
+        },
+        {
+          "title": "navado (6)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667327-b82ac7.png",
+          "width": 4835,
+          "height": 3277
+        }
+      ]
+    },
+    {
+      "id": "logo",
+      "meta": {
+        "id": "logo",
+        "chapter": "logo",
+        "title": "Vạn Thuận Phát",
+        "tag": "LOGO DESIGN",
+        "desc": "Hình tượng hổ được phát triển thành biểu trưng mạnh mẽ, kết hợp mảng hình cách điệu với các phương án màu xanh đậm, vàng và đơn sắc. Bộ hình cho thấy khả năng chuyển đổi màu sắc trong các bối cảnh ứng dụng khác nhau.",
+        "deliverables": "Logo chính · Biến thể màu · Trình bày nhận diện",
+        "color": "#171839",
+        "ink": "#f0f0e6"
+      },
+      "items": [
+        {
+          "title": "cover",
+          "image": "projects/01-logo/01-van-thuan-phat/01-cover.jpg",
+          "width": 1800,
+          "height": 1350
+        },
+        {
+          "title": "logo vtp 1",
+          "image": "projects/01-logo/01-van-thuan-phat/02-logo-vtp-1.jpg",
+          "width": 1800,
+          "height": 1800
+        },
+        {
+          "title": "logo vtp 3",
+          "image": "projects/01-logo/01-van-thuan-phat/03-logo-vtp-3.jpg",
+          "width": 1342,
+          "height": 1800
+        },
+        {
+          "title": "logo vtp 4",
+          "image": "projects/01-logo/01-van-thuan-phat/04-logo-vtp-4.jpg",
+          "width": 1342,
+          "height": 1800
+        },
+        {
+          "title": "logo vtp 5",
+          "image": "projects/01-logo/01-van-thuan-phat/05-logo-vtp-5.jpg",
+          "width": 1342,
+          "height": 1800
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "meta": {
+        "id": "social",
+        "chapter": "social",
+        "title": "SEFA",
+        "tag": "SOCIAL MEDIA DESIGN",
+        "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA ",
+        "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
+        "color": "#0aa9ff",
+        "ink": "#16313e"
+      },
+      "items": [
+        {
+          "title": "SOCIAL1",
+          "image": "projects/04-social/01-social-post/1798441005930-c70e51.png",
+          "width": 1000,
+          "height": 630
+        },
+        {
+          "title": "SOCIAL 5",
+          "image": "projects/04-social/01-social-post/1798441005920-e8d366.png",
+          "width": 901,
+          "height": 901
+        },
+        {
+          "title": "SOCIAL6",
+          "image": "projects/04-social/01-social-post/1798441005940-d591df.png",
+          "width": 1000,
+          "height": 630
+        },
+        {
+          "title": "SOCIAL 2",
+          "image": "projects/04-social/01-social-post/1798441005950-8ef755.png",
+          "width": 901,
+          "height": 604
+        },
+        {
+          "title": "SOCIAL 3",
+          "image": "projects/04-social/01-social-post/1798441005958-4c6fde.png",
+          "width": 901,
+          "height": 901
+        },
+        {
+          "title": "SOCIAL 4",
+          "image": "projects/04-social/01-social-post/1798441005970-a0238f.png",
+          "width": 901,
+          "height": 901
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "meta": {
+        "id": "other",
+        "chapter": "other",
+        "title": "Khu Phố Văn Hóa",
+        "tag": "GAME ART / GRADUATION PROJECT",
+        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
+        "deliverables": "Game art · Environment · Character design · UI",
+        "color": "#edd8a3",
+        "ink": "#2d3323"
+      },
+      "items": [
+        {
+          "title": "cover",
+          "image": "projects/07-other/01-khu-pho-van-hoa/01-cover.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 2",
+          "image": "projects/07-other/01-khu-pho-van-hoa/02-game-2.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 4",
+          "image": "projects/07-other/01-khu-pho-van-hoa/03-game-4.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 5",
+          "image": "projects/07-other/01-khu-pho-van-hoa/04-game-5.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 1",
+          "image": "projects/07-other/01-khu-pho-van-hoa/05-game-1.jpg",
+          "width": 1012,
+          "height": 1800
+        },
+        {
+          "title": "game 7",
+          "image": "projects/07-other/01-khu-pho-van-hoa/06-game-7.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 8",
+          "image": "projects/07-other/01-khu-pho-van-hoa/07-game-8.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 9",
+          "image": "projects/07-other/01-khu-pho-van-hoa/08-game-9.jpg",
+          "width": 1800,
+          "height": 1012
+        },
+        {
+          "title": "game 10",
+          "image": "projects/07-other/01-khu-pho-van-hoa/09-game-10.jpg",
+          "width": 1800,
+          "height": 1005
+        },
+        {
+          "title": "game 11",
+          "image": "projects/07-other/01-khu-pho-van-hoa/10-game-11.jpg",
+          "width": 1800,
+          "height": 1454
+        }
+      ]
+    },
+    {
+      "id": "packing",
+      "meta": {
+        "id": "packing",
+        "chapter": "packing",
+        "title": "Trà Tà Xùa",
+        "tag": "PACKAGING / ILLUSTRATION",
+        "desc": "Thiết kế bao bì kết hợp hình ảnh vùng cao, nhân vật minh họa, mảng hình cách điệu và bảng màu gợi cảnh quan Tây Bắc.",
+        "deliverables": "Mặt bao bì · Minh họa · Biến thể trình bày",
+        "color": "#d5e5df",
+        "ink": "#142e2a"
+      },
+      "items": [
+        {
+          "title": "trà Tà Xùa (2)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444652025-01fd83.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "trà Tà Xùa (1)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444651956-254fff.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "trà tà xùa",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444904708-ecd557.png",
+          "width": 3024,
+          "height": 4032
+        },
+        {
+          "title": "trà Tà Xùa (4)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444651891-be2600.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "trà Tà Xùa (2)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444651981-3c6f71.jpg",
+          "width": 1192,
+          "height": 908
+        },
+        {
+          "title": "trà Tà Xùa (3)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444652129-08420a.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "trà Tà Xùa (1)",
+          "image": "projects/05-packing/01-tra-ta-xua/1798444651915-4e6452.jpg",
+          "width": 1192,
+          "height": 908
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "meta": {
+        "id": "motion",
+        "chapter": "motion",
+        "title": "Tò Te Tí",
+        "tag": "MOTION GRAPHICS",
+        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
+        "deliverables": "Motion graphics · Visual development · Video preview",
+        "color": "#211a4a",
+        "ink": "#f0eeff"
+      },
+      "items": [
+        {
+          "title": "tò te tí",
+          "video": "projects/06-motion/01-to-te-ti/1798443441956-6f901b.mp4"
+        },
+        {
+          "title": "cover",
+          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
+          "width": 1800,
+          "height": 1668,
+          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
+        }
+      ]
+    },
+    {
+      "id": "motion-2",
+      "meta": {
+        "id": "motion-2",
+        "chapter": "packing",
+        "title": "MDA",
+        "tag": "Packing",
+        "desc": "",
+        "deliverables": "Packing",
+        "color": "#f2eddf",
+        "ink": "#172321"
+      },
+      "items": [
+        {
+          "title": "Trà  (1)",
+          "image": "projects/06-motion/02-motion-collection/1798444759555-f61d6e.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "Trà  (1)",
+          "image": "projects/06-motion/02-motion-collection/1798444818164-80f050.png",
+          "width": 1448,
+          "height": 1086
+        },
+        {
+          "title": "Trà  (3)",
+          "image": "projects/06-motion/02-motion-collection/1798444759528-480d53.jpg",
+          "width": 1018,
+          "height": 1143
+        },
+        {
+          "title": "Trà  (1)",
+          "image": "projects/06-motion/02-motion-collection/1798444759542-7240aa.jpg",
+          "width": 1018,
+          "height": 1143
+        },
+        {
+          "title": "Trà  (2)",
+          "image": "projects/06-motion/02-motion-collection/1798444759598-a32cfc.jpg",
+          "width": 1018,
+          "height": 1143
+        }
+      ]
+    },
+    {
+      "id": "du-an-moi-my6zcedb",
+      "meta": {
+        "id": "du-an-moi-my6zcedb",
+        "chapter": "media",
+        "title": "Quả Chanh",
+        "tag": "MOTION",
+        "desc": "",
+        "deliverables": "video",
+        "color": "#af0bb1",
+        "ink": "#eefe16"
+      },
+      "items": [
+        {
+          "title": "quả chanh (2)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444428270-49a7d1.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "title": "quả chanh (1)",
+          "video": "projects/manager/du-an-moi-my6zcedb/1798444414416-cedb83.mp4"
+        },
+        {
+          "title": "quả chanh (2)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444417623-1858d0.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "title": "quả chanh (1)",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444417710-d96321.jpg",
+          "width": 1921,
+          "height": 1080
+        }
+      ]
     }
   ],
-  "version": "e8e0aa93c0bad5fd3ce2bc110c124a4c27783b432dbc94ff2d10367e065d395f"
+  "version": "2e00c11420eb825899cba340c34c7fabf67a4ebad0967d4f931ace219643262e"
 };
