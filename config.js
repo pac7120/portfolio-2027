@@ -73,6 +73,7 @@ window.PORTFOLIO = {
   "projectOrder": [
     "branding",
     "other-2",
+    "craft-2",
     "packing",
     "other",
     "media",
@@ -84,7 +85,7 @@ window.PORTFOLIO = {
     "social",
     "packing-2",
     "motion-2",
-    "craft-2"
+    "du-an-moi-my6wtaji"
   ],
   "chapters": [
     {
@@ -248,15 +249,9 @@ window.PORTFOLIO = {
           "deliverables": "Banner · Poster social · Backdrop",
           "color": "#c41425",
           "ink": "#fff4e8",
-          "image": "projects/03-media/02-campaign-visuals/01-cover.jpg",
+          "image": "projects/03-media/02-campaign-visuals/02-media-2.jpg",
           "video": "",
           "gallery": [
-            {
-              "title": "media 2",
-              "image": "projects/03-media/02-campaign-visuals/02-media-2.jpg",
-              "width": 1200,
-              "height": 1800
-            },
             {
               "title": "media 3",
               "image": "projects/03-media/02-campaign-visuals/03-media-3.jpg",
@@ -279,6 +274,44 @@ window.PORTFOLIO = {
       "title": "Social Post",
       "sub": "Digital / social graphics",
       "projects": [
+        {
+          "id": "craft-2",
+          "title": "Oliva",
+          "tag": "EDITORIAL / GRAPHIC ART",
+          "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
+          "deliverables": "Banner",
+          "color": "#ff006f",
+          "ink": "#000000",
+          "image": "projects/08-craft/02-editorial-apparel/1798440297000-57b44f.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "Oliva (4)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440355988-54c79a.webp",
+              "width": 2048,
+              "height": 1152
+            },
+            {
+              "title": "Oliva (2)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296924-92f12d.webp",
+              "width": 2048,
+              "height": 1152
+            },
+            {
+              "title": "Oliva (1)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296880-5c2f7f.webp",
+              "width": 2480,
+              "height": 1552
+            },
+            {
+              "title": "Oliva (3)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296954-1fc5a2.webp",
+              "width": 2048,
+              "height": 1638
+            }
+          ],
+          "folder": "projects/08-craft/02-editorial-apparel"
+        },
         {
           "id": "social",
           "title": "Social in motion",
@@ -364,6 +397,128 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/04-social/01-social-post"
+        },
+        {
+          "id": "du-an-moi-my6wtaji",
+          "title": "BANNER",
+          "tag": "GRAPHIC DESIGN",
+          "desc": "",
+          "deliverables": "",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "BANNER (2)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (3)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
+              "width": 1200,
+              "height": 1775
+            },
+            {
+              "title": "BANNER (4)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
+              "width": 1200,
+              "height": 3025
+            },
+            {
+              "title": "BANNER (5)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (6)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (7)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (8)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (9)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (10)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (11)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (12)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (13)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
+              "width": 1200,
+              "height": 1771
+            },
+            {
+              "title": "BANNER (14)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (15)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (16)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (17)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (18)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (19)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my6wtaji"
         }
       ]
     },
@@ -689,62 +844,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/08-craft/01-co-be-quang-khan-do"
-        },
-        {
-          "id": "craft-2",
-          "title": "Editorial & apparel",
-          "tag": "EDITORIAL / GRAPHIC ART",
-          "desc": "Tuyển chọn thiết kế sách học, tạp chí và đồ họa áo. Mỗi ấn phẩm sử dụng phân cấp chữ và hình ảnh phù hợp với mục đích truyền thông.",
-          "deliverables": "Editorial · Dàn trang sách · Apparel graphics",
-          "color": "#e3ddcf",
-          "ink": "#242a29",
-          "image": "projects/08-craft/02-editorial-apparel/01-cover.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "craft 4",
-              "image": "projects/08-craft/02-editorial-apparel/02-craft-4.jpg",
-              "width": 1273,
-              "height": 1800
-            },
-            {
-              "title": "craft 5",
-              "image": "projects/08-craft/02-editorial-apparel/03-craft-5.jpg",
-              "width": 1273,
-              "height": 1800
-            },
-            {
-              "title": "craft 7",
-              "image": "projects/08-craft/02-editorial-apparel/04-craft-7.jpg",
-              "width": 1800,
-              "height": 1200
-            },
-            {
-              "title": "craft 8",
-              "image": "projects/08-craft/02-editorial-apparel/05-craft-8.jpg",
-              "width": 1800,
-              "height": 1200
-            },
-            {
-              "title": "craft 11",
-              "image": "projects/08-craft/02-editorial-apparel/06-craft-11.jpg",
-              "width": 1273,
-              "height": 1800
-            },
-            {
-              "title": "craft 12",
-              "image": "projects/08-craft/02-editorial-apparel/07-craft-12.jpg",
-              "width": 1273,
-              "height": 1800
-            },
-            {
-              "title": "craft 13",
-              "image": "projects/08-craft/02-editorial-apparel/08-craft-13.jpg",
-              "width": 1800,
-              "height": 1350
-            }
-          ],
-          "folder": "projects/08-craft/02-editorial-apparel"
         }
       ]
     }

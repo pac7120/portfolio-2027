@@ -1,11 +1,11 @@
 {
   "id": "craft-2",
-  "chapter": "craft",
-  "title": "Editorial & apparel",
+  "chapter": "social",
+  "title": "Oliva",
   "tag": "EDITORIAL / GRAPHIC ART",
-  "desc": "Tuyển chọn thiết kế sách học, tạp chí và đồ họa áo. Mỗi ấn phẩm sử dụng phân cấp chữ và hình ảnh phù hợp với mục đích truyền thông.",
-  "deliverables": "Editorial · Dàn trang sách · Apparel graphics",
-  "color": "#e3ddcf",
-  "ink": "#242a29",
+  "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
+  "deliverables": "Banner",
+  "color": "#ff006f",
+  "ink": "#000000",
   "hidden": false
 }
