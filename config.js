@@ -76,9 +76,7 @@ window.PORTFOLIO = {
     "craft-2",
     "packing",
     "other",
-    "media",
     "motion",
-    "craft",
     "logo",
     "logo-2",
     "media-2",
@@ -214,60 +212,7 @@ window.PORTFOLIO = {
       "id": "media",
       "title": "Media",
       "sub": "Campaigns & events",
-      "projects": [
-        {
-          "id": "media",
-          "title": "Tinh Hoa Bắc Bộ",
-          "tag": "EVENT / KEY VISUAL",
-          "desc": "Hình ảnh nhân vật, hoa văn và sắc đỏ–xanh lấy cảm hứng từ văn hóa Bắc Bộ. Key visual được triển khai thành poster, banner dọc và thẻ đeo sự kiện.",
-          "deliverables": "Key visual · Poster · Thẻ sự kiện",
-          "color": "#ab4d43",
-          "ink": "#fff4e8",
-          "image": "projects/03-media/01-tinh-hoa-bac-bo/01-cover.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "event 2",
-              "image": "projects/03-media/01-tinh-hoa-bac-bo/02-event-2.jpg",
-              "width": 800,
-              "height": 1800
-            },
-            {
-              "title": "event 3",
-              "image": "projects/03-media/01-tinh-hoa-bac-bo/03-event-3.jpg",
-              "width": 638,
-              "height": 1016
-            }
-          ],
-          "folder": "projects/03-media/01-tinh-hoa-bac-bo"
-        },
-        {
-          "id": "media-2",
-          "title": "Campaign visuals",
-          "tag": "ADVERTISING / SOCIAL",
-          "desc": "Tuyển chọn hình ảnh quảng cáo với bố cục nhấn mạnh tiêu đề, sản phẩm và thông điệp, gồm ấn phẩm thời trang, mỹ phẩm và backdrop sự kiện.",
-          "deliverables": "Banner · Poster social · Backdrop",
-          "color": "#c41425",
-          "ink": "#fff4e8",
-          "image": "projects/03-media/02-campaign-visuals/02-media-2.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "media 3",
-              "image": "projects/03-media/02-campaign-visuals/03-media-3.jpg",
-              "width": 1350,
-              "height": 1800
-            },
-            {
-              "title": "event 4",
-              "image": "projects/03-media/02-campaign-visuals/04-event-4.jpg",
-              "width": 1800,
-              "height": 525
-            }
-          ],
-          "folder": "projects/03-media/02-campaign-visuals"
-        }
-      ]
+      "projects": []
     },
     {
       "id": "social",
@@ -311,6 +256,68 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/08-craft/02-editorial-apparel"
+        },
+        {
+          "id": "media-2",
+          "title": "TOSHIKO",
+          "tag": " SOCIAL",
+          "desc": "Bộ ấn phẩm truyền thông được xây dựng theo concept lễ hội mua sắm kết hợp không gian công nghệ hiện đại. Sắc xanh dương chủ đạo phối cùng vàng nổi bật, hiệu ứng ánh sáng, bục trưng bày 3D và các khối đồ họa chuyển động tạo nên cảm giác sôi động, trẻ trung và giàu năng lượng. Hệ thống typography nổi khối giúp nhấn mạnh các thông điệp ưu đãi, trong khi bố cục nhất quán giữa các thiết kế tăng khả năng nhận diện chiến dịch và làm nổi bật sản phẩm.",
+          "deliverables": "Banner · Poster social ",
+          "color": "#1714c2",
+          "ink": "#fff4e8",
+          "image": "projects/03-media/02-campaign-visuals/1798440775183-7a88cb.png",
+          "video": "",
+          "gallery": [
+            {
+              "title": "TOSIKO (4)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775122-69f4f3.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (5)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775132-a966de.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (6)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775141-28da96.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (7)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775151-a4bfaf.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (8)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775162-901398.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (9)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775172-ee327d.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (2)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775193-8d3572.png",
+              "width": 600,
+              "height": 600
+            },
+            {
+              "title": "TOSIKO (3)",
+              "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
+              "width": 600,
+              "height": 600
+            }
+          ],
+          "folder": "projects/03-media/02-campaign-visuals"
         },
         {
           "id": "social",
@@ -806,46 +813,7 @@ window.PORTFOLIO = {
       "id": "craft",
       "title": "Craft Art",
       "sub": "Editorial & illustration",
-      "projects": [
-        {
-          "id": "craft",
-          "title": "Cô bé quàng khăn đỏ",
-          "tag": "BOOK / ILLUSTRATION",
-          "desc": "Minh họa và dàn trang truyện cổ tích với màu nước nhẹ, nhân vật biểu cảm và không gian mang chất cổ tích.",
-          "deliverables": "Book layout · Illustration · Bìa sách",
-          "color": "#ebd8d9",
-          "ink": "#32252b",
-          "image": "projects/08-craft/01-co-be-quang-khan-do/01-cover.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "craft 2",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/02-craft-2.jpg",
-              "width": 254,
-              "height": 360
-            },
-            {
-              "title": "craft 3",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/03-craft-3.jpg",
-              "width": 254,
-              "height": 360
-            },
-            {
-              "title": "craft 9",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/04-craft-9.jpg",
-              "width": 254,
-              "height": 360
-            },
-            {
-              "title": "craft 10",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/05-craft-10.jpg",
-              "width": 254,
-              "height": 360
-            }
-          ],
-          "folder": "projects/08-craft/01-co-be-quang-khan-do"
-        }
-      ]
+      "projects": []
     }
   ]
 };
