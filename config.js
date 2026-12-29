@@ -74,6 +74,7 @@ window.PORTFOLIO = {
     "craft-2",
     "media-2",
     "du-an-moi-my6wtaji",
+    "du-an-moi-my8gch9g",
     "du-an-moi-my713mz1",
     "branding",
     "motion",
@@ -94,6 +95,44 @@ window.PORTFOLIO = {
       "title": "Logo",
       "sub": "Marks & symbols",
       "projects": [
+        {
+          "id": "du-an-moi-my8gch9g",
+          "title": "Khởi Sắc -2026 (BIDV)",
+          "tag": "GRAPHIC DESIGN",
+          "desc": "Concept nguồn cội-khởi sắc",
+          "deliverables": "Banner-Visual led",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "projects/manager/du-an-moi-my8gch9g/1798533406833-213488.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "3171c9245032735.69a50bdf7caa3",
+              "image": "projects/manager/du-an-moi-my8gch9g/1798533406904-e18bd9.webp",
+              "width": 3780,
+              "height": 2126
+            },
+            {
+              "title": "bb54b2245032735.69a50bdf7bfee",
+              "image": "projects/manager/du-an-moi-my8gch9g/1798533406971-bda17c.webp",
+              "width": 3780,
+              "height": 2126
+            },
+            {
+              "title": "be4589245032735.69a50bdf7af5f",
+              "image": "projects/manager/du-an-moi-my8gch9g/1798533407033-f90ff0.webp",
+              "width": 3780,
+              "height": 2126
+            },
+            {
+              "title": "ebbc17245032735.69a50bdf7c559 - Copy",
+              "image": "projects/manager/du-an-moi-my8gch9g/1798533407107-ac1e66.webp",
+              "width": 3780,
+              "height": 2126
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my8gch9g"
+        },
         {
           "id": "logo",
           "title": "Vạn Thuận Phát",
