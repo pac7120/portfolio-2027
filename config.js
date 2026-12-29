@@ -71,15 +71,15 @@ window.PORTFOLIO = {
     "Nhiếp ảnh"
   ],
   "projectOrder": [
-    "other",
-    "other-2",
-    "motion",
+    "craft-2",
     "media-2",
+    "du-an-moi-my6wtaji",
     "du-an-moi-my713mz1",
     "branding",
+    "motion",
     "craft",
-    "craft-2",
-    "du-an-moi-my6wtaji",
+    "other-2",
+    "other",
     "logo-2",
     "packing-2",
     "logo",
@@ -234,6 +234,44 @@ window.PORTFOLIO = {
       "sub": "Digital / social graphics",
       "projects": [
         {
+          "id": "craft-2",
+          "title": "Oliva",
+          "tag": "EDITORIAL / GRAPHIC ART",
+          "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
+          "deliverables": "Banner",
+          "color": "#ff006f",
+          "ink": "#000000",
+          "image": "projects/08-craft/02-editorial-apparel/1798440297000-57b44f.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "Oliva (4)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440355988-54c79a.webp",
+              "width": 2048,
+              "height": 1152
+            },
+            {
+              "title": "Oliva (2)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296924-92f12d.webp",
+              "width": 2048,
+              "height": 1152
+            },
+            {
+              "title": "Oliva (1)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296880-5c2f7f.webp",
+              "width": 2480,
+              "height": 1552
+            },
+            {
+              "title": "Oliva (3)",
+              "image": "projects/08-craft/02-editorial-apparel/1798440296954-1fc5a2.webp",
+              "width": 2048,
+              "height": 1638
+            }
+          ],
+          "folder": "projects/08-craft/02-editorial-apparel"
+        },
+        {
           "id": "media-2",
           "title": "TOSHIKO",
           "tag": " SOCIAL",
@@ -294,6 +332,128 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/03-media/02-campaign-visuals"
+        },
+        {
+          "id": "du-an-moi-my6wtaji",
+          "title": "BANNER",
+          "tag": "GRAPHIC DESIGN",
+          "desc": "",
+          "deliverables": "",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "BANNER (2)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (3)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
+              "width": 1200,
+              "height": 1775
+            },
+            {
+              "title": "BANNER (4)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
+              "width": 1200,
+              "height": 3025
+            },
+            {
+              "title": "BANNER (5)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (6)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (7)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (8)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (9)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (10)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (11)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (12)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (13)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
+              "width": 1200,
+              "height": 1771
+            },
+            {
+              "title": "BANNER (14)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (15)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (16)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (17)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (18)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (19)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my6wtaji"
         },
         {
           "id": "du-an-moi-my713mz1",
@@ -452,166 +612,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/manager/du-an-moi-my713mz1"
-        },
-        {
-          "id": "craft-2",
-          "title": "Oliva",
-          "tag": "EDITORIAL / GRAPHIC ART",
-          "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
-          "deliverables": "Banner",
-          "color": "#ff006f",
-          "ink": "#000000",
-          "image": "projects/08-craft/02-editorial-apparel/1798440297000-57b44f.webp",
-          "video": "",
-          "gallery": [
-            {
-              "title": "Oliva (4)",
-              "image": "projects/08-craft/02-editorial-apparel/1798440355988-54c79a.webp",
-              "width": 2048,
-              "height": 1152
-            },
-            {
-              "title": "Oliva (2)",
-              "image": "projects/08-craft/02-editorial-apparel/1798440296924-92f12d.webp",
-              "width": 2048,
-              "height": 1152
-            },
-            {
-              "title": "Oliva (1)",
-              "image": "projects/08-craft/02-editorial-apparel/1798440296880-5c2f7f.webp",
-              "width": 2480,
-              "height": 1552
-            },
-            {
-              "title": "Oliva (3)",
-              "image": "projects/08-craft/02-editorial-apparel/1798440296954-1fc5a2.webp",
-              "width": 2048,
-              "height": 1638
-            }
-          ],
-          "folder": "projects/08-craft/02-editorial-apparel"
-        },
-        {
-          "id": "du-an-moi-my6wtaji",
-          "title": "BANNER",
-          "tag": "GRAPHIC DESIGN",
-          "desc": "",
-          "deliverables": "",
-          "color": "#8c1625",
-          "ink": "#ffffff",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
-          "video": "",
-          "gallery": [
-            {
-              "title": "BANNER (2)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (3)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
-              "width": 1200,
-              "height": 1775
-            },
-            {
-              "title": "BANNER (4)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
-              "width": 1200,
-              "height": 3025
-            },
-            {
-              "title": "BANNER (5)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
-              "width": 1200,
-              "height": 1177
-            },
-            {
-              "title": "BANNER (6)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (7)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (8)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (9)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (10)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (11)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (12)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (13)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
-              "width": 1200,
-              "height": 1771
-            },
-            {
-              "title": "BANNER (14)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (15)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
-              "width": 1200,
-              "height": 1177
-            },
-            {
-              "title": "BANNER (16)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (17)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (18)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (19)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
-              "width": 1200,
-              "height": 1200
-            }
-          ],
-          "folder": "projects/manager/du-an-moi-my6wtaji"
         },
         {
           "id": "logo-2",
@@ -1044,6 +1044,170 @@ window.PORTFOLIO = {
       "sub": "Games & experiments",
       "projects": [
         {
+          "id": "craft",
+          "title": "Tạp chí thời trang",
+          "tag": "BOOK / ILLUSTRATION",
+          "desc": "",
+          "deliverables": "Book layout · Illustration · Bìa sách",
+          "color": "#ebd8d9",
+          "ink": "#32252b",
+          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445756528-08b276.png",
+          "video": "",
+          "gallery": [
+            {
+              "title": "tạp chí",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445863940-5b1789.png",
+              "width": 2480,
+              "height": 3508
+            },
+            {
+              "title": "pofolio-07",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445908789-28d655.png",
+              "width": 6251,
+              "height": 3407
+            },
+            {
+              "title": "chot62",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869860-0f41c7.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot68",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869952-b4b5b2.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot67",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870096-c336bb.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot66",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870245-27ee88.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot63",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870749-9ae5e4.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot64",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870616-03b4a7.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "chot65",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870417-6d80a9.png",
+              "width": 4961,
+              "height": 3508
+            },
+            {
+              "title": "9_a_5",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945251-c0a7b7.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_4",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945319-49d4e2.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_3",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945386-1b05d1.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_2",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945454-e6c196.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_7",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945541-e91fb9.png",
+              "width": 2424,
+              "height": 1818
+            },
+            {
+              "title": "9_a_6",
+              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945608-a2878b.png",
+              "width": 2424,
+              "height": 1818
+            }
+          ],
+          "folder": "projects/08-craft/01-co-be-quang-khan-do"
+        },
+        {
+          "id": "other-2",
+          "title": "Dark Hours ",
+          "tag": "GAME VISUALS",
+          "desc": "Các dự án game sử dụng hai hướng thị giác khác nhau: tông tối và kịch tính ở Dark Hours, bố cục kể chuyện và chất liệu minh họa ở Tà Mực.",
+          "deliverables": "Poster · Banner game · Game interface",
+          "color": "#080542",
+          "ink": "#f0ece9",
+          "image": "projects/07-other/02-dark-hours-ta-muc/01-cover.jpg",
+          "video": "",
+          "gallery": [
+            {
+              "title": "DARK HOURS",
+              "video": "projects/07-other/02-dark-hours-ta-muc/1798304045787-c448b5.mp4"
+            },
+            {
+              "title": "DARK HOURS 1",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563606-14a8be.png",
+              "width": 6251,
+              "height": 2791
+            },
+            {
+              "title": "DARK HOURS 2",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563705-e9c45a.png",
+              "width": 6251,
+              "height": 1744
+            },
+            {
+              "title": "DARK HOURS 3",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563782-9edf80.png",
+              "width": 6251,
+              "height": 1737
+            },
+            {
+              "title": "DARK HOURS 4",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563860-93bbbe.png",
+              "width": 6251,
+              "height": 1751
+            },
+            {
+              "title": "DARK HOURS 5",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563949-e2e909.png",
+              "width": 6251,
+              "height": 1749
+            },
+            {
+              "title": "STANDEE",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798304237670-787ec2.png",
+              "width": 703,
+              "height": 1875
+            },
+            {
+              "title": "POSTER",
+              "image": "projects/07-other/02-dark-hours-ta-muc/1798304263431-d1cb8e.png",
+              "width": 568,
+              "height": 851
+            }
+          ],
+          "folder": "projects/07-other/02-dark-hours-ta-muc"
+        },
+        {
           "id": "other",
           "title": "Khu Phố Văn Hóa",
           "tag": "GAME ART / GRADUATION PROJECT",
@@ -1166,170 +1330,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/07-other/01-khu-pho-van-hoa"
-        },
-        {
-          "id": "other-2",
-          "title": "Dark Hours ",
-          "tag": "GAME VISUALS",
-          "desc": "Các dự án game sử dụng hai hướng thị giác khác nhau: tông tối và kịch tính ở Dark Hours, bố cục kể chuyện và chất liệu minh họa ở Tà Mực.",
-          "deliverables": "Poster · Banner game · Game interface",
-          "color": "#080542",
-          "ink": "#f0ece9",
-          "image": "projects/07-other/02-dark-hours-ta-muc/01-cover.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "DARK HOURS",
-              "video": "projects/07-other/02-dark-hours-ta-muc/1798304045787-c448b5.mp4"
-            },
-            {
-              "title": "DARK HOURS 1",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563606-14a8be.png",
-              "width": 6251,
-              "height": 2791
-            },
-            {
-              "title": "DARK HOURS 2",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563705-e9c45a.png",
-              "width": 6251,
-              "height": 1744
-            },
-            {
-              "title": "DARK HOURS 3",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563782-9edf80.png",
-              "width": 6251,
-              "height": 1737
-            },
-            {
-              "title": "DARK HOURS 4",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563860-93bbbe.png",
-              "width": 6251,
-              "height": 1751
-            },
-            {
-              "title": "DARK HOURS 5",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798303563949-e2e909.png",
-              "width": 6251,
-              "height": 1749
-            },
-            {
-              "title": "STANDEE",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798304237670-787ec2.png",
-              "width": 703,
-              "height": 1875
-            },
-            {
-              "title": "POSTER",
-              "image": "projects/07-other/02-dark-hours-ta-muc/1798304263431-d1cb8e.png",
-              "width": 568,
-              "height": 851
-            }
-          ],
-          "folder": "projects/07-other/02-dark-hours-ta-muc"
-        },
-        {
-          "id": "craft",
-          "title": "Tạp chí thời trang",
-          "tag": "BOOK / ILLUSTRATION",
-          "desc": "",
-          "deliverables": "Book layout · Illustration · Bìa sách",
-          "color": "#ebd8d9",
-          "ink": "#32252b",
-          "image": "projects/08-craft/01-co-be-quang-khan-do/1798445756528-08b276.png",
-          "video": "",
-          "gallery": [
-            {
-              "title": "tạp chí",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445863940-5b1789.png",
-              "width": 2480,
-              "height": 3508
-            },
-            {
-              "title": "pofolio-07",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445908789-28d655.png",
-              "width": 6251,
-              "height": 3407
-            },
-            {
-              "title": "chot62",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869860-0f41c7.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot68",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445869952-b4b5b2.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot67",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870096-c336bb.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot66",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870245-27ee88.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot63",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870749-9ae5e4.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot64",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870616-03b4a7.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "chot65",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445870417-6d80a9.png",
-              "width": 4961,
-              "height": 3508
-            },
-            {
-              "title": "9_a_5",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945251-c0a7b7.png",
-              "width": 2424,
-              "height": 1818
-            },
-            {
-              "title": "9_a_4",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945319-49d4e2.png",
-              "width": 2424,
-              "height": 1818
-            },
-            {
-              "title": "9_a_3",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945386-1b05d1.png",
-              "width": 2424,
-              "height": 1818
-            },
-            {
-              "title": "9_a_2",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945454-e6c196.png",
-              "width": 2424,
-              "height": 1818
-            },
-            {
-              "title": "9_a_7",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945541-e91fb9.png",
-              "width": 2424,
-              "height": 1818
-            },
-            {
-              "title": "9_a_6",
-              "image": "projects/08-craft/01-co-be-quang-khan-do/1798445945608-a2878b.png",
-              "width": 2424,
-              "height": 1818
-            }
-          ],
-          "folder": "projects/08-craft/01-co-be-quang-khan-do"
         }
       ]
     },

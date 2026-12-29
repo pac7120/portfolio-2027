@@ -1,226 +1,47 @@
 window.PROJECT_MANIFEST = {
   "projects": [
     {
-      "id": "other",
+      "id": "craft-2",
       "meta": {
-        "id": "other",
-        "chapter": "other",
-        "title": "Khu Phố Văn Hóa",
-        "tag": "GAME ART / GRADUATION PROJECT",
-        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
-        "deliverables": "Game art · Environment · Character design · UI",
-        "color": "#edd8a3",
-        "ink": "#2d3323"
+        "id": "craft-2",
+        "chapter": "social",
+        "title": "Oliva",
+        "tag": "EDITORIAL / GRAPHIC ART",
+        "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
+        "deliverables": "Banner",
+        "color": "#ff006f",
+        "ink": "#000000"
       },
       "items": [
         {
-          "title": "game",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446521587-efc06f.png",
-          "width": 3840,
-          "height": 2160
+          "title": "Oliva (4)",
+          "image": "projects/08-craft/02-editorial-apparel/1798440297000-57b44f.webp",
+          "width": 2048,
+          "height": 1152
         },
         {
-          "title": "game (2)",
-          "video": "projects/07-other/01-khu-pho-van-hoa/1798447204513-cd8f56.mp4"
+          "title": "Oliva (4)",
+          "image": "projects/08-craft/02-editorial-apparel/1798440355988-54c79a.webp",
+          "width": 2048,
+          "height": 1152
         },
         {
-          "title": "game (1)",
-          "video": "projects/07-other/01-khu-pho-van-hoa/1798446934228-d3004a.mp4"
+          "title": "Oliva (2)",
+          "image": "projects/08-craft/02-editorial-apparel/1798440296924-92f12d.webp",
+          "width": 2048,
+          "height": 1152
         },
         {
-          "title": "game (1)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606336-de7af9.png",
-          "width": 3840,
-          "height": 2160
+          "title": "Oliva (1)",
+          "image": "projects/08-craft/02-editorial-apparel/1798440296880-5c2f7f.webp",
+          "width": 2480,
+          "height": 1552
         },
         {
-          "title": "game (3)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607094-ed3408.png",
-          "width": 2333,
-          "height": 4320
-        },
-        {
-          "title": "game (8)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606457-3c4dcb.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "game (7)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606601-e71146.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "game (6)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606706-38e9c9.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "game (5)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606852-338634.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "game (2)",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607200-d9e9a7.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "rr ps5",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765692-7a13b2.png",
-          "width": 3282,
-          "height": 1925
-        },
-        {
-          "title": "rr ps6",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765765-c74b7f.png",
-          "width": 3282,
-          "height": 1925
-        },
-        {
-          "title": "demo 4",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446808118-e83ded.png",
-          "width": 2754,
-          "height": 1536
-        },
-        {
-          "title": "stande_in chiều rộng 16, chiều dài scale",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765592-2a1e6b.png",
-          "width": 1701,
-          "height": 4535
-        },
-        {
-          "title": "demo1",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446816931-9e6562.png",
-          "width": 2608,
-          "height": 1600
-        },
-        {
-          "title": "demo2",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446830587-08b262.png",
-          "width": 2752,
-          "height": 1536
-        },
-        {
-          "title": "HOME_1",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446838005-746b22.png",
-          "width": 7680,
-          "height": 4320
-        },
-        {
-          "title": "Khu tập thể",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446842708-460526.png",
-          "width": 15000,
-          "height": 8437
-        },
-        {
-          "title": "trang chủ",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446855669-962be4.png",
-          "width": 3840,
-          "height": 2160
-        },
-        {
-          "title": "Artboard 1 copy",
-          "image": "projects/07-other/01-khu-pho-van-hoa/1798446894536-be266d.png",
-          "width": 3840,
-          "height": 2160
-        }
-      ]
-    },
-    {
-      "id": "other-2",
-      "meta": {
-        "id": "other-2",
-        "chapter": "other",
-        "title": "Dark Hours ",
-        "tag": "GAME VISUALS",
-        "desc": "Các dự án game sử dụng hai hướng thị giác khác nhau: tông tối và kịch tính ở Dark Hours, bố cục kể chuyện và chất liệu minh họa ở Tà Mực.",
-        "deliverables": "Poster · Banner game · Game interface",
-        "color": "#080542",
-        "ink": "#f0ece9"
-      },
-      "items": [
-        {
-          "title": "cover",
-          "image": "projects/07-other/02-dark-hours-ta-muc/01-cover.jpg",
-          "width": 596,
-          "height": 334
-        },
-        {
-          "title": "DARK HOURS",
-          "video": "projects/07-other/02-dark-hours-ta-muc/1798304045787-c448b5.mp4"
-        },
-        {
-          "title": "DARK HOURS 1",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563606-14a8be.png",
-          "width": 6251,
-          "height": 2791
-        },
-        {
-          "title": "DARK HOURS 2",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563705-e9c45a.png",
-          "width": 6251,
-          "height": 1744
-        },
-        {
-          "title": "DARK HOURS 3",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563782-9edf80.png",
-          "width": 6251,
-          "height": 1737
-        },
-        {
-          "title": "DARK HOURS 4",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563860-93bbbe.png",
-          "width": 6251,
-          "height": 1751
-        },
-        {
-          "title": "DARK HOURS 5",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563949-e2e909.png",
-          "width": 6251,
-          "height": 1749
-        },
-        {
-          "title": "STANDEE",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798304237670-787ec2.png",
-          "width": 703,
-          "height": 1875
-        },
-        {
-          "title": "POSTER",
-          "image": "projects/07-other/02-dark-hours-ta-muc/1798304263431-d1cb8e.png",
-          "width": 568,
-          "height": 851
-        }
-      ]
-    },
-    {
-      "id": "motion",
-      "meta": {
-        "id": "motion",
-        "chapter": "motion",
-        "title": "Tò Te Tí",
-        "tag": "MOTION GRAPHICS",
-        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
-        "deliverables": "Motion graphics · Visual development · Video preview",
-        "color": "#211a4a",
-        "ink": "#f0eeff"
-      },
-      "items": [
-        {
-          "title": "tò te tí",
-          "video": "projects/06-motion/01-to-te-ti/1798443441956-6f901b.mp4"
-        },
-        {
-          "title": "cover",
-          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
-          "width": 1800,
-          "height": 1668,
-          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
+          "title": "Oliva (3)",
+          "image": "projects/08-craft/02-editorial-apparel/1798440296954-1fc5a2.webp",
+          "width": 2048,
+          "height": 1638
         }
       ]
     },
@@ -290,6 +111,135 @@ window.PROJECT_MANIFEST = {
           "image": "projects/03-media/02-campaign-visuals/1798440775203-92f127.png",
           "width": 600,
           "height": 600
+        }
+      ]
+    },
+    {
+      "id": "du-an-moi-my6wtaji",
+      "meta": {
+        "id": "du-an-moi-my6wtaji",
+        "chapter": "social",
+        "title": "BANNER",
+        "tag": "GRAPHIC DESIGN",
+        "desc": "",
+        "deliverables": "",
+        "color": "#8c1625",
+        "ink": "#ffffff"
+      },
+      "items": [
+        {
+          "title": "BANNER (1)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
+          "width": 1200,
+          "height": 1188
+        },
+        {
+          "title": "BANNER (2)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (3)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
+          "width": 1200,
+          "height": 1775
+        },
+        {
+          "title": "BANNER (4)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
+          "width": 1200,
+          "height": 3025
+        },
+        {
+          "title": "BANNER (5)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
+          "width": 1200,
+          "height": 1177
+        },
+        {
+          "title": "BANNER (6)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (7)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (8)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (9)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (10)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (11)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (12)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (13)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
+          "width": 1200,
+          "height": 1771
+        },
+        {
+          "title": "BANNER (14)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (15)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
+          "width": 1200,
+          "height": 1177
+        },
+        {
+          "title": "BANNER (16)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (17)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (18)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (19)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
+          "width": 1200,
+          "height": 1200
         }
       ]
     },
@@ -516,6 +466,32 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
+      "id": "motion",
+      "meta": {
+        "id": "motion",
+        "chapter": "motion",
+        "title": "Tò Te Tí",
+        "tag": "MOTION GRAPHICS",
+        "desc": "Dự án thử nghiệm hình ảnh chuyển động lấy cảm hứng từ không gian và ánh sáng. Tài nguyên gồm khung hình minh họa và đoạn video motion.",
+        "deliverables": "Motion graphics · Visual development · Video preview",
+        "color": "#211a4a",
+        "ink": "#f0eeff"
+      },
+      "items": [
+        {
+          "title": "tò te tí",
+          "video": "projects/06-motion/01-to-te-ti/1798443441956-6f901b.mp4"
+        },
+        {
+          "title": "cover",
+          "image": "projects/06-motion/01-to-te-ti/01-cover.jpg",
+          "width": 1800,
+          "height": 1668,
+          "video": "projects/06-motion/01-to-te-ti/01-cover.mp4"
+        }
+      ]
+    },
+    {
       "id": "craft",
       "meta": {
         "id": "craft",
@@ -627,176 +603,200 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "craft-2",
+      "id": "other-2",
       "meta": {
-        "id": "craft-2",
-        "chapter": "social",
-        "title": "Oliva",
-        "tag": "EDITORIAL / GRAPHIC ART",
-        "desc": "Bộ thiết kế khai thác vẻ đẹp dịu dàng, tươi mới và nữ tính thông qua sắc hồng chủ đạo, hình ảnh hoa anh đào cùng những dải chất lỏng mềm mại bao quanh sản phẩm. Hiệu ứng ánh sáng, bọt nước và chuyển động tạo cảm giác trong trẻo, giàu sức sống, gợi liên tưởng đến trải nghiệm chăm sóc làn da. Bố cục tập trung làm nổi bật bao bì sản phẩm, đồng thời kết hợp typography hiện đại để truyền tải tinh thần thương hiệu một cách nhất quán và thu hút trên các ấn phẩm quảng cáo.",
-        "deliverables": "Banner",
-        "color": "#ff006f",
-        "ink": "#000000"
+        "id": "other-2",
+        "chapter": "other",
+        "title": "Dark Hours ",
+        "tag": "GAME VISUALS",
+        "desc": "Các dự án game sử dụng hai hướng thị giác khác nhau: tông tối và kịch tính ở Dark Hours, bố cục kể chuyện và chất liệu minh họa ở Tà Mực.",
+        "deliverables": "Poster · Banner game · Game interface",
+        "color": "#080542",
+        "ink": "#f0ece9"
       },
       "items": [
         {
-          "title": "Oliva (4)",
-          "image": "projects/08-craft/02-editorial-apparel/1798440297000-57b44f.webp",
-          "width": 2048,
-          "height": 1152
+          "title": "cover",
+          "image": "projects/07-other/02-dark-hours-ta-muc/01-cover.jpg",
+          "width": 596,
+          "height": 334
         },
         {
-          "title": "Oliva (4)",
-          "image": "projects/08-craft/02-editorial-apparel/1798440355988-54c79a.webp",
-          "width": 2048,
-          "height": 1152
+          "title": "DARK HOURS",
+          "video": "projects/07-other/02-dark-hours-ta-muc/1798304045787-c448b5.mp4"
         },
         {
-          "title": "Oliva (2)",
-          "image": "projects/08-craft/02-editorial-apparel/1798440296924-92f12d.webp",
-          "width": 2048,
-          "height": 1152
+          "title": "DARK HOURS 1",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563606-14a8be.png",
+          "width": 6251,
+          "height": 2791
         },
         {
-          "title": "Oliva (1)",
-          "image": "projects/08-craft/02-editorial-apparel/1798440296880-5c2f7f.webp",
-          "width": 2480,
-          "height": 1552
+          "title": "DARK HOURS 2",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563705-e9c45a.png",
+          "width": 6251,
+          "height": 1744
         },
         {
-          "title": "Oliva (3)",
-          "image": "projects/08-craft/02-editorial-apparel/1798440296954-1fc5a2.webp",
-          "width": 2048,
-          "height": 1638
+          "title": "DARK HOURS 3",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563782-9edf80.png",
+          "width": 6251,
+          "height": 1737
+        },
+        {
+          "title": "DARK HOURS 4",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563860-93bbbe.png",
+          "width": 6251,
+          "height": 1751
+        },
+        {
+          "title": "DARK HOURS 5",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798303563949-e2e909.png",
+          "width": 6251,
+          "height": 1749
+        },
+        {
+          "title": "STANDEE",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798304237670-787ec2.png",
+          "width": 703,
+          "height": 1875
+        },
+        {
+          "title": "POSTER",
+          "image": "projects/07-other/02-dark-hours-ta-muc/1798304263431-d1cb8e.png",
+          "width": 568,
+          "height": 851
         }
       ]
     },
     {
-      "id": "du-an-moi-my6wtaji",
+      "id": "other",
       "meta": {
-        "id": "du-an-moi-my6wtaji",
-        "chapter": "social",
-        "title": "BANNER",
-        "tag": "GRAPHIC DESIGN",
-        "desc": "",
-        "deliverables": "",
-        "color": "#8c1625",
-        "ink": "#ffffff"
+        "id": "other",
+        "chapter": "other",
+        "title": "Khu Phố Văn Hóa",
+        "tag": "GAME ART / GRADUATION PROJECT",
+        "desc": "Đồ án tốt nghiệp game 2D dựa trên không gian Hà Nội, phát triển hình ảnh khu dân cư, nhân vật và giao diện với ngôn ngữ minh họa cách điệu. Bộ hình gồm cảnh quan, character sheet, UI và poster.",
+        "deliverables": "Game art · Environment · Character design · UI",
+        "color": "#edd8a3",
+        "ink": "#2d3323"
       },
       "items": [
         {
-          "title": "BANNER (1)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
-          "width": 1200,
-          "height": 1188
+          "title": "game",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446521587-efc06f.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (2)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (2)",
+          "video": "projects/07-other/01-khu-pho-van-hoa/1798447204513-cd8f56.mp4"
         },
         {
-          "title": "BANNER (3)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
-          "width": 1200,
-          "height": 1775
+          "title": "game (1)",
+          "video": "projects/07-other/01-khu-pho-van-hoa/1798446934228-d3004a.mp4"
         },
         {
-          "title": "BANNER (4)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
-          "width": 1200,
-          "height": 3025
+          "title": "game (1)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606336-de7af9.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (5)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
-          "width": 1200,
-          "height": 1177
+          "title": "game (3)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607094-ed3408.png",
+          "width": 2333,
+          "height": 4320
         },
         {
-          "title": "BANNER (6)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (8)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606457-3c4dcb.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (7)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (7)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606601-e71146.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (8)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (6)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606706-38e9c9.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (9)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (5)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446606852-338634.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (10)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "game (2)",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446607200-d9e9a7.png",
+          "width": 3840,
+          "height": 2160
         },
         {
-          "title": "BANNER (11)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "rr ps5",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765692-7a13b2.png",
+          "width": 3282,
+          "height": 1925
         },
         {
-          "title": "BANNER (12)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "rr ps6",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765765-c74b7f.png",
+          "width": 3282,
+          "height": 1925
         },
         {
-          "title": "BANNER (13)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
-          "width": 1200,
-          "height": 1771
+          "title": "demo 4",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446808118-e83ded.png",
+          "width": 2754,
+          "height": 1536
         },
         {
-          "title": "BANNER (14)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "stande_in chiều rộng 16, chiều dài scale",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446765592-2a1e6b.png",
+          "width": 1701,
+          "height": 4535
         },
         {
-          "title": "BANNER (15)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
-          "width": 1200,
-          "height": 1177
+          "title": "demo1",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446816931-9e6562.png",
+          "width": 2608,
+          "height": 1600
         },
         {
-          "title": "BANNER (16)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "demo2",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446830587-08b262.png",
+          "width": 2752,
+          "height": 1536
         },
         {
-          "title": "BANNER (17)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "HOME_1",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446838005-746b22.png",
+          "width": 7680,
+          "height": 4320
         },
         {
-          "title": "BANNER (18)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "Khu tập thể",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446842708-460526.png",
+          "width": 15000,
+          "height": 8437
         },
         {
-          "title": "BANNER (19)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "trang chủ",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446855669-962be4.png",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "title": "Artboard 1 copy",
+          "image": "projects/07-other/01-khu-pho-van-hoa/1798446894536-be266d.png",
+          "width": 3840,
+          "height": 2160
         }
       ]
     },
@@ -1306,5 +1306,5 @@ window.PROJECT_MANIFEST = {
       ]
     }
   ],
-  "version": "4106d79c7a79415e007a1deb0c341412ca457e49ce384c8df9c381059c1c3c71"
+  "version": "37f22618b1ee4062cb38f04c9ddecd4b7fd23876f0ed6ec21c088d62af98acd8"
 };
