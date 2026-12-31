@@ -1,6 +1,59 @@
 window.PROJECT_MANIFEST = {
   "projects": [
     {
+      "id": "du-an-moi-mybea4ke",
+      "meta": {
+        "id": "du-an-moi-mybea4ke",
+        "chapter": "media",
+        "title": "Fashion Campaign (karvemeilleur)",
+        "tag": "Video",
+        "desc": "",
+        "deliverables": "",
+        "color": "#8c1625",
+        "ink": "#ffffff"
+      },
+      "items": [
+        {
+          "title": "kv",
+          "image": "projects/manager/du-an-moi-mybea4ke/1798711705204-580f86.jpg",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "title": "1 (8)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4"
+        },
+        {
+          "title": "1 (7)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420724-2104a4.mp4"
+        },
+        {
+          "title": "1 (4)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420809-7c24be.mp4"
+        },
+        {
+          "title": "1 (1)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420759-540a59.mp4"
+        },
+        {
+          "title": "1 (2)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420774-22e771.mp4"
+        },
+        {
+          "title": "1 (3)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420789-c20ce0.mp4"
+        },
+        {
+          "title": "1 (5)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420825-8153a6.mp4"
+        },
+        {
+          "title": "1 (6)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420837-cd5351.mp4"
+        }
+      ]
+    },
+    {
       "id": "craft-2",
       "meta": {
         "id": "craft-2",
@@ -115,131 +168,59 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "du-an-moi-my6wtaji",
+      "id": "packing-2",
       "meta": {
-        "id": "du-an-moi-my6wtaji",
-        "chapter": "social",
-        "title": "BANNER",
-        "tag": "GRAPHIC DESIGN",
-        "desc": "",
-        "deliverables": "",
-        "color": "#8c1625",
-        "ink": "#ffffff"
+        "id": "packing-2",
+        "chapter": "packing",
+        "title": "NAVADO Packing",
+        "tag": "PACKAGING DESIGN",
+        "desc": "Tuyển chọn đồ họa bao bì và nhãn sản phẩm. Các thiết kế thể hiện cách dàn thông tin, màu nhận diện và hình ảnh trên nhiều loại vật phẩm.",
+        "deliverables": "Bao bì · Túi giấy · Tem nhãn",
+        "color": "#203959",
+        "ink": "#f7f4e9"
       },
       "items": [
         {
-          "title": "BANNER (1)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
-          "width": 1200,
-          "height": 1188
+          "title": "navado (1)",
+          "image": "projects/05-packing/02-packaging-studies/1798441666887-57ba24.png",
+          "width": 6112,
+          "height": 3610
         },
         {
-          "title": "BANNER (2)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "navado (1)",
+          "image": "projects/05-packing/02-packaging-studies/1798441677251-00c864.png",
+          "width": 6112,
+          "height": 3610
         },
         {
-          "title": "BANNER (3)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
-          "width": 1200,
-          "height": 1775
+          "title": "navado (2)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667011-cb177a.png",
+          "width": 5716,
+          "height": 3220
         },
         {
-          "title": "BANNER (4)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
-          "width": 1200,
-          "height": 3025
+          "title": "navado (3)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667112-69ce63.png",
+          "width": 3857,
+          "height": 4974
         },
         {
-          "title": "BANNER (5)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
-          "width": 1200,
-          "height": 1177
+          "title": "navado (4)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667215-782630.png",
+          "width": 3081,
+          "height": 3081
         },
         {
-          "title": "BANNER (6)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "navado (5)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667277-5363b8.png",
+          "width": 3081,
+          "height": 3080
         },
         {
-          "title": "BANNER (7)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (8)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (9)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (10)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (11)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (12)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (13)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
-          "width": 1200,
-          "height": 1771
-        },
-        {
-          "title": "BANNER (14)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (15)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
-          "width": 1200,
-          "height": 1177
-        },
-        {
-          "title": "BANNER (16)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (17)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (18)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
-          "width": 1200,
-          "height": 1200
-        },
-        {
-          "title": "BANNER (19)",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
-          "width": 1200,
-          "height": 1200
+          "title": "navado (6)",
+          "image": "projects/05-packing/02-packaging-studies/1798441667327-b82ac7.png",
+          "width": 4835,
+          "height": 3277
         }
       ]
     },
@@ -454,6 +435,219 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
+      "id": "logo-2",
+      "meta": {
+        "id": "logo-2",
+        "chapter": "social",
+        "title": "karvemeilleur",
+        "tag": "BANNER",
+        "desc": "Bộ ấn phẩm được phát triển từ tinh thần streetwear cá tính, kết hợp typography mạnh mẽ, họa tiết graffiti và bảng màu tương phản cao. Mỗi thiết kế khai thác một sắc thái riêng phù hợp với đặc điểm của sản phẩm, đồng thời giữ sự nhất quán trong ngôn ngữ thị giác của thương hiệu. Bố cục ưu tiên hình ảnh trang phục và các góc nhìn trước – sau, giúp khách hàng dễ dàng tiếp cận thông tin sản phẩm, đồng thời tạo điểm nhấn nổi bật trên mạng xã hội.",
+        "deliverables": "banner",
+        "color": "#ffea00",
+        "ink": "#172333"
+      },
+      "items": [
+        {
+          "title": "karvemeilleur (20)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349788-a0452c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (16)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349766-b188d1.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (13)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349752-f03980.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (14)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349758-44cdb7.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (15)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349761-ed326a.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (17)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349772-ed81a5.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (18)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349778-255930.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (19)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349783-c87a42.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (21)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349794-a9a807.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (22)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349800-98150d.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (23)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349805-c50002.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (24)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349811-d52229.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (25)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349815-e2f7b1.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (26)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349821-674dcc.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (27)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349828-90412b.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (28)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349835-709071.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (29)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349842-15b995.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (30)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349848-72ae61.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (31)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349853-bad91c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (32)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349857-bf4c4c.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (33)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349863-fc4fff.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (1)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349868-b94200.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (2)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349873-3eab78.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (3)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349877-9ab405.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (4)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349884-d53b5f.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (5)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349889-4d83e5.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (6)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349894-265eee.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (7)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349899-162fa6.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (8)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349904-f7c594.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (9)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349910-f51171.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (10)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349915-f44639.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (11)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349919-c0a7f0.jpg",
+          "width": 206,
+          "height": 206
+        },
+        {
+          "title": "karvemeilleur (12)",
+          "image": "projects/01-logo/02-neu-global-study/1798441349924-c0fb2a.jpg",
+          "width": 206,
+          "height": 206
+        }
+      ]
+    },
+    {
       "id": "branding",
       "meta": {
         "id": "branding",
@@ -507,6 +701,135 @@ window.PROJECT_MANIFEST = {
           "image": "projects/02-branding/01-hactech/1798302876141-2b82f9.png",
           "width": 1254,
           "height": 1254
+        }
+      ]
+    },
+    {
+      "id": "du-an-moi-my6wtaji",
+      "meta": {
+        "id": "du-an-moi-my6wtaji",
+        "chapter": "social",
+        "title": "BANNER",
+        "tag": "GRAPHIC DESIGN",
+        "desc": "",
+        "deliverables": "",
+        "color": "#8c1625",
+        "ink": "#ffffff"
+      },
+      "items": [
+        {
+          "title": "BANNER (1)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
+          "width": 1200,
+          "height": 1188
+        },
+        {
+          "title": "BANNER (2)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (3)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
+          "width": 1200,
+          "height": 1775
+        },
+        {
+          "title": "BANNER (4)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
+          "width": 1200,
+          "height": 3025
+        },
+        {
+          "title": "BANNER (5)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
+          "width": 1200,
+          "height": 1177
+        },
+        {
+          "title": "BANNER (6)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (7)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (8)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (9)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (10)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (11)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (12)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (13)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
+          "width": 1200,
+          "height": 1771
+        },
+        {
+          "title": "BANNER (14)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (15)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
+          "width": 1200,
+          "height": 1177
+        },
+        {
+          "title": "BANNER (16)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (17)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (18)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "title": "BANNER (19)",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
+          "width": 1200,
+          "height": 1200
         }
       ]
     },
@@ -846,276 +1169,6 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "logo-2",
-      "meta": {
-        "id": "logo-2",
-        "chapter": "social",
-        "title": "karvemeilleur",
-        "tag": "BANNER",
-        "desc": "Bộ ấn phẩm được phát triển từ tinh thần streetwear cá tính, kết hợp typography mạnh mẽ, họa tiết graffiti và bảng màu tương phản cao. Mỗi thiết kế khai thác một sắc thái riêng phù hợp với đặc điểm của sản phẩm, đồng thời giữ sự nhất quán trong ngôn ngữ thị giác của thương hiệu. Bố cục ưu tiên hình ảnh trang phục và các góc nhìn trước – sau, giúp khách hàng dễ dàng tiếp cận thông tin sản phẩm, đồng thời tạo điểm nhấn nổi bật trên mạng xã hội.",
-        "deliverables": "banner",
-        "color": "#ffea00",
-        "ink": "#172333"
-      },
-      "items": [
-        {
-          "title": "karvemeilleur (20)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349788-a0452c.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (16)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349766-b188d1.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (13)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349752-f03980.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (14)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349758-44cdb7.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (15)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349761-ed326a.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (17)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349772-ed81a5.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (18)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349778-255930.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (19)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349783-c87a42.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (21)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349794-a9a807.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (22)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349800-98150d.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (23)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349805-c50002.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (24)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349811-d52229.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (25)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349815-e2f7b1.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (26)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349821-674dcc.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (27)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349828-90412b.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (28)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349835-709071.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (29)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349842-15b995.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (30)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349848-72ae61.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (31)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349853-bad91c.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (32)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349857-bf4c4c.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (33)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349863-fc4fff.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (1)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349868-b94200.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (2)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349873-3eab78.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (3)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349877-9ab405.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (4)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349884-d53b5f.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (5)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349889-4d83e5.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (6)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349894-265eee.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (7)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349899-162fa6.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (8)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349904-f7c594.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (9)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349910-f51171.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (10)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349915-f44639.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (11)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349919-c0a7f0.jpg",
-          "width": 206,
-          "height": 206
-        },
-        {
-          "title": "karvemeilleur (12)",
-          "image": "projects/01-logo/02-neu-global-study/1798441349924-c0fb2a.jpg",
-          "width": 206,
-          "height": 206
-        }
-      ]
-    },
-    {
-      "id": "packing-2",
-      "meta": {
-        "id": "packing-2",
-        "chapter": "packing",
-        "title": "NAVADO Packing",
-        "tag": "PACKAGING DESIGN",
-        "desc": "Tuyển chọn đồ họa bao bì và nhãn sản phẩm. Các thiết kế thể hiện cách dàn thông tin, màu nhận diện và hình ảnh trên nhiều loại vật phẩm.",
-        "deliverables": "Bao bì · Túi giấy · Tem nhãn",
-        "color": "#203959",
-        "ink": "#f7f4e9"
-      },
-      "items": [
-        {
-          "title": "navado (1)",
-          "image": "projects/05-packing/02-packaging-studies/1798441666887-57ba24.png",
-          "width": 6112,
-          "height": 3610
-        },
-        {
-          "title": "navado (1)",
-          "image": "projects/05-packing/02-packaging-studies/1798441677251-00c864.png",
-          "width": 6112,
-          "height": 3610
-        },
-        {
-          "title": "navado (2)",
-          "image": "projects/05-packing/02-packaging-studies/1798441667011-cb177a.png",
-          "width": 5716,
-          "height": 3220
-        },
-        {
-          "title": "navado (3)",
-          "image": "projects/05-packing/02-packaging-studies/1798441667112-69ce63.png",
-          "width": 3857,
-          "height": 4974
-        },
-        {
-          "title": "navado (4)",
-          "image": "projects/05-packing/02-packaging-studies/1798441667215-782630.png",
-          "width": 3081,
-          "height": 3081
-        },
-        {
-          "title": "navado (5)",
-          "image": "projects/05-packing/02-packaging-studies/1798441667277-5363b8.png",
-          "width": 3081,
-          "height": 3080
-        },
-        {
-          "title": "navado (6)",
-          "image": "projects/05-packing/02-packaging-studies/1798441667327-b82ac7.png",
-          "width": 4835,
-          "height": 3277
-        }
-      ]
-    },
-    {
       "id": "logo",
       "meta": {
         "id": "logo",
@@ -1298,54 +1351,7 @@ window.PROJECT_MANIFEST = {
           "height": 1143
         }
       ]
-    },
-    {
-      "id": "du-an-moi-mybea4ke",
-      "meta": {
-        "id": "du-an-moi-mybea4ke",
-        "chapter": "media",
-        "title": "Fashion Campaign (karvemeilleur)",
-        "tag": "Video",
-        "desc": "",
-        "deliverables": "",
-        "color": "#8c1625",
-        "ink": "#ffffff"
-      },
-      "items": [
-        {
-          "title": "1 (8)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4"
-        },
-        {
-          "title": "1 (7)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420724-2104a4.mp4"
-        },
-        {
-          "title": "1 (4)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420809-7c24be.mp4"
-        },
-        {
-          "title": "1 (1)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420759-540a59.mp4"
-        },
-        {
-          "title": "1 (2)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420774-22e771.mp4"
-        },
-        {
-          "title": "1 (3)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420789-c20ce0.mp4"
-        },
-        {
-          "title": "1 (5)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420825-8153a6.mp4"
-        },
-        {
-          "title": "1 (6)",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420837-cd5351.mp4"
-        }
-      ]
     }
   ],
-  "version": "dc98950c2bbbf2babab8743a02fa9d675c62bc4cb5f0e4c8c53114ebaca45da8"
+  "version": "079304ad8b651a79270cee65fe28023caf343fec7b6fac958e8d8cfbd1a5f568"
 };

@@ -71,23 +71,23 @@ window.PORTFOLIO = {
     "Nhiếp ảnh"
   ],
   "projectOrder": [
+    "du-an-moi-mybea4ke",
     "craft-2",
     "media-2",
-    "du-an-moi-my6wtaji",
+    "packing-2",
     "du-an-moi-my8gch9g",
     "du-an-moi-my713mz1",
+    "logo-2",
     "branding",
+    "du-an-moi-my6wtaji",
     "motion",
     "craft",
     "other-2",
     "other",
-    "logo-2",
-    "packing-2",
     "logo",
     "packing",
     "du-an-moi-my6zcedb",
-    "motion-2",
-    "du-an-moi-mybea4ke"
+    "motion-2"
   ],
   "chapters": [
     {
@@ -236,36 +236,6 @@ window.PORTFOLIO = {
       "sub": "Campaigns & events",
       "projects": [
         {
-          "id": "du-an-moi-my6zcedb",
-          "title": "Quả Chanh",
-          "tag": "MOTION",
-          "desc": "",
-          "deliverables": "video",
-          "color": "#af0bb1",
-          "ink": "#eefe16",
-          "image": "projects/manager/du-an-moi-my6zcedb/1798444428270-49a7d1.jpg",
-          "video": "",
-          "gallery": [
-            {
-              "title": "quả chanh (1)",
-              "video": "projects/manager/du-an-moi-my6zcedb/1798444414416-cedb83.mp4"
-            },
-            {
-              "title": "quả chanh (2)",
-              "image": "projects/manager/du-an-moi-my6zcedb/1798444417623-1858d0.jpg",
-              "width": 1920,
-              "height": 1080
-            },
-            {
-              "title": "quả chanh (1)",
-              "image": "projects/manager/du-an-moi-my6zcedb/1798444417710-d96321.jpg",
-              "width": 1921,
-              "height": 1080
-            }
-          ],
-          "folder": "projects/manager/du-an-moi-my6zcedb"
-        },
-        {
           "id": "du-an-moi-mybea4ke",
           "title": "Fashion Campaign (karvemeilleur)",
           "tag": "Video",
@@ -273,9 +243,13 @@ window.PORTFOLIO = {
           "deliverables": "",
           "color": "#8c1625",
           "ink": "#ffffff",
-          "image": "",
-          "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4",
+          "image": "projects/manager/du-an-moi-mybea4ke/1798711705204-580f86.jpg",
+          "video": "",
           "gallery": [
+            {
+              "title": "1 (8)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4"
+            },
             {
               "title": "1 (7)",
               "video": "projects/manager/du-an-moi-mybea4ke/1798711420724-2104a4.mp4"
@@ -306,6 +280,36 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/manager/du-an-moi-mybea4ke"
+        },
+        {
+          "id": "du-an-moi-my6zcedb",
+          "title": "Quả Chanh",
+          "tag": "MOTION",
+          "desc": "",
+          "deliverables": "video",
+          "color": "#af0bb1",
+          "ink": "#eefe16",
+          "image": "projects/manager/du-an-moi-my6zcedb/1798444428270-49a7d1.jpg",
+          "video": "",
+          "gallery": [
+            {
+              "title": "quả chanh (1)",
+              "video": "projects/manager/du-an-moi-my6zcedb/1798444414416-cedb83.mp4"
+            },
+            {
+              "title": "quả chanh (2)",
+              "image": "projects/manager/du-an-moi-my6zcedb/1798444417623-1858d0.jpg",
+              "width": 1920,
+              "height": 1080
+            },
+            {
+              "title": "quả chanh (1)",
+              "image": "projects/manager/du-an-moi-my6zcedb/1798444417710-d96321.jpg",
+              "width": 1921,
+              "height": 1080
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my6zcedb"
         }
       ]
     },
@@ -413,128 +417,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/03-media/02-campaign-visuals"
-        },
-        {
-          "id": "du-an-moi-my6wtaji",
-          "title": "BANNER",
-          "tag": "GRAPHIC DESIGN",
-          "desc": "",
-          "deliverables": "",
-          "color": "#8c1625",
-          "ink": "#ffffff",
-          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
-          "video": "",
-          "gallery": [
-            {
-              "title": "BANNER (2)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (3)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
-              "width": 1200,
-              "height": 1775
-            },
-            {
-              "title": "BANNER (4)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
-              "width": 1200,
-              "height": 3025
-            },
-            {
-              "title": "BANNER (5)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
-              "width": 1200,
-              "height": 1177
-            },
-            {
-              "title": "BANNER (6)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (7)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (8)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (9)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (10)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (11)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (12)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (13)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
-              "width": 1200,
-              "height": 1771
-            },
-            {
-              "title": "BANNER (14)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (15)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
-              "width": 1200,
-              "height": 1177
-            },
-            {
-              "title": "BANNER (16)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (17)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (18)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
-              "width": 1200,
-              "height": 1200
-            },
-            {
-              "title": "BANNER (19)",
-              "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
-              "width": 1200,
-              "height": 1200
-            }
-          ],
-          "folder": "projects/manager/du-an-moi-my6wtaji"
         },
         {
           "id": "du-an-moi-my713mz1",
@@ -899,6 +781,128 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/01-logo/02-neu-global-study"
+        },
+        {
+          "id": "du-an-moi-my6wtaji",
+          "title": "BANNER",
+          "tag": "GRAPHIC DESIGN",
+          "desc": "",
+          "deliverables": "",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "projects/manager/du-an-moi-my6wtaji/1798440559908-813423.webp",
+          "video": "",
+          "gallery": [
+            {
+              "title": "BANNER (2)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559935-740142.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (3)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559960-f27b6b.webp",
+              "width": 1200,
+              "height": 1775
+            },
+            {
+              "title": "BANNER (4)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440559994-7c3cc7.webp",
+              "width": 1200,
+              "height": 3025
+            },
+            {
+              "title": "BANNER (5)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560044-2bf2b7.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (6)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560072-ce73f4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (7)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560096-c283a4.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (8)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560114-3f42e6.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (9)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560133-a6b347.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (10)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560153-a6a367.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (11)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560178-8673c9.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (12)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560198-34b266.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (13)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560218-f1d6bd.webp",
+              "width": 1200,
+              "height": 1771
+            },
+            {
+              "title": "BANNER (14)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560254-cae37a.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (15)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560278-c401de.webp",
+              "width": 1200,
+              "height": 1177
+            },
+            {
+              "title": "BANNER (16)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560304-6e980c.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (17)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560328-f81772.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (18)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560353-ffca85.webp",
+              "width": 1200,
+              "height": 1200
+            },
+            {
+              "title": "BANNER (19)",
+              "image": "projects/manager/du-an-moi-my6wtaji/1798440560377-ca076b.webp",
+              "width": 1200,
+              "height": 1200
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-my6wtaji"
         }
       ]
     },
