@@ -87,7 +87,7 @@ window.PORTFOLIO = {
     "packing",
     "du-an-moi-my6zcedb",
     "motion-2",
-    "social"
+    "du-an-moi-mybea4ke"
   ],
   "chapters": [
     {
@@ -264,6 +264,48 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/manager/du-an-moi-my6zcedb"
+        },
+        {
+          "id": "du-an-moi-mybea4ke",
+          "title": "Fashion Campaign (karvemeilleur)",
+          "tag": "Video",
+          "desc": "",
+          "deliverables": "",
+          "color": "#8c1625",
+          "ink": "#ffffff",
+          "image": "",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4",
+          "gallery": [
+            {
+              "title": "1 (7)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420724-2104a4.mp4"
+            },
+            {
+              "title": "1 (4)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420809-7c24be.mp4"
+            },
+            {
+              "title": "1 (1)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420759-540a59.mp4"
+            },
+            {
+              "title": "1 (2)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420774-22e771.mp4"
+            },
+            {
+              "title": "1 (3)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420789-c20ce0.mp4"
+            },
+            {
+              "title": "1 (5)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420825-8153a6.mp4"
+            },
+            {
+              "title": "1 (6)",
+              "video": "projects/manager/du-an-moi-mybea4ke/1798711420837-cd5351.mp4"
+            }
+          ],
+          "folder": "projects/manager/du-an-moi-mybea4ke"
         }
       ]
     },
@@ -857,50 +899,6 @@ window.PORTFOLIO = {
             }
           ],
           "folder": "projects/01-logo/02-neu-global-study"
-        },
-        {
-          "id": "social",
-          "title": "SEFA",
-          "tag": "SOCIAL MEDIA DESIGN",
-          "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA ",
-          "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
-          "color": "#0aa9ff",
-          "ink": "#16313e",
-          "image": "projects/04-social/01-social-post/1798441005930-c70e51.png",
-          "video": "",
-          "gallery": [
-            {
-              "title": "SOCIAL 5",
-              "image": "projects/04-social/01-social-post/1798441005920-e8d366.png",
-              "width": 901,
-              "height": 901
-            },
-            {
-              "title": "SOCIAL6",
-              "image": "projects/04-social/01-social-post/1798441005940-d591df.png",
-              "width": 1000,
-              "height": 630
-            },
-            {
-              "title": "SOCIAL 2",
-              "image": "projects/04-social/01-social-post/1798441005950-8ef755.png",
-              "width": 901,
-              "height": 604
-            },
-            {
-              "title": "SOCIAL 3",
-              "image": "projects/04-social/01-social-post/1798441005958-4c6fde.png",
-              "width": 901,
-              "height": 901
-            },
-            {
-              "title": "SOCIAL 4",
-              "image": "projects/04-social/01-social-post/1798441005970-a0238f.png",
-              "width": 901,
-              "height": 901
-            }
-          ],
-          "folder": "projects/04-social/01-social-post"
         }
       ]
     },

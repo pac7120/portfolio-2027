@@ -1300,56 +1300,52 @@ window.PROJECT_MANIFEST = {
       ]
     },
     {
-      "id": "social",
+      "id": "du-an-moi-mybea4ke",
       "meta": {
-        "id": "social",
-        "chapter": "social",
-        "title": "SEFA",
-        "tag": "SOCIAL MEDIA DESIGN",
-        "desc": "Tuyển tập các thiết kế nội dung mạng xã hội đã thực hiện: LinWeb, ấn phẩm SEFA ",
-        "deliverables": "Bộ social · Banner quảng cáo · Cover chiến dịch",
-        "color": "#0aa9ff",
-        "ink": "#16313e"
+        "id": "du-an-moi-mybea4ke",
+        "chapter": "media",
+        "title": "Fashion Campaign (karvemeilleur)",
+        "tag": "Video",
+        "desc": "",
+        "deliverables": "",
+        "color": "#8c1625",
+        "ink": "#ffffff"
       },
       "items": [
         {
-          "title": "SOCIAL1",
-          "image": "projects/04-social/01-social-post/1798441005930-c70e51.png",
-          "width": 1000,
-          "height": 630
+          "title": "1 (8)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420741-7c64ee.mp4"
         },
         {
-          "title": "SOCIAL 5",
-          "image": "projects/04-social/01-social-post/1798441005920-e8d366.png",
-          "width": 901,
-          "height": 901
+          "title": "1 (7)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420724-2104a4.mp4"
         },
         {
-          "title": "SOCIAL6",
-          "image": "projects/04-social/01-social-post/1798441005940-d591df.png",
-          "width": 1000,
-          "height": 630
+          "title": "1 (4)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420809-7c24be.mp4"
         },
         {
-          "title": "SOCIAL 2",
-          "image": "projects/04-social/01-social-post/1798441005950-8ef755.png",
-          "width": 901,
-          "height": 604
+          "title": "1 (1)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420759-540a59.mp4"
         },
         {
-          "title": "SOCIAL 3",
-          "image": "projects/04-social/01-social-post/1798441005958-4c6fde.png",
-          "width": 901,
-          "height": 901
+          "title": "1 (2)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420774-22e771.mp4"
         },
         {
-          "title": "SOCIAL 4",
-          "image": "projects/04-social/01-social-post/1798441005970-a0238f.png",
-          "width": 901,
-          "height": 901
+          "title": "1 (3)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420789-c20ce0.mp4"
+        },
+        {
+          "title": "1 (5)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420825-8153a6.mp4"
+        },
+        {
+          "title": "1 (6)",
+          "video": "projects/manager/du-an-moi-mybea4ke/1798711420837-cd5351.mp4"
         }
       ]
     }
   ],
-  "version": "9bff024bf9489ab2093e9a94e42f3221de9a9701a66db96f6aab0228b20539f6"
+  "version": "dc98950c2bbbf2babab8743a02fa9d675c62bc4cb5f0e4c8c53114ebaca45da8"
 };
